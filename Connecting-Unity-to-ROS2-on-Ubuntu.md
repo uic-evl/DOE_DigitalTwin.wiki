@@ -1,4 +1,4 @@
-# Package Instalation
+# Package Installation
 To connect ROS2 to Unity on Ubuntu, you will need to do some setup both in Unity and for ROS2. You should reference [Unity's setup instructions](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros-environment) in addition to this guide if you need more detail. 
 
 ## ROS2 
@@ -22,10 +22,17 @@ You should now have the ROS TCP Endpoint package installed. You can test this by
 2. Create a new Unity project and Open Unity Editor 
 3. Open `Window -> Package Manager`
 4. Click the "+" button in the upper left corner and choose `Add package from git URL....`
+
+   ![Screenshot 2024-03-13 145015](https://github.com/uic-evl/digital-twin/assets/93362699/ce904dbb-cb54-46be-86cd-4f9e24ef3aaa)
+
 5. Enter `https://github.com/Unity-Technologies/ROS-TCP-Connector.git?path=/com.unity.robotics.ros-tcp-connector`
 6. Click `Add`
+    * If upon clicking 'Add' and nothing happens in response (no notification that it is being installed), choose `Add package from git disk...`
 
-You should now have the Unity Package installed, and you should see a `Robotics` tab at the top of the editor. 
+You should now have the Unity Package installed under `Packages - Other`, and you should see a `Robotics` tab at the top of the editor. 
+
+   ![Screenshot 2024-03-13 145055](https://github.com/uic-evl/digital-twin/assets/93362699/d4dd5f17-bcd0-4726-8b0b-54c272061342)
+
 
 # Unity Set Up
 
@@ -48,6 +55,9 @@ Now, we will pass this message information to the Unity Package to create the C#
 3. In the `ROS message path` field, you will need to either paste in or browse to a `msg` folder (or, a folder containing a `msg` folder).
 * The ROS common interfaces as a lot of subgroups. You only need to add the folders that contain messages you need. You can check this with the `ros2 topic info <topic_name> -v` command. 
 4. Click on the `build <message_number> msgs` button to generate the C# scripts. 
+   
+![Screenshot 2024-03-13 150219](https://github.com/uic-evl/digital-twin/assets/93362699/f15f5f12-3f75-44e2-b183-584c1595725c)
+
 For more details, including screenshots, refer to the final section (Install Unity Robotics Demo) of [this guide](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md).
 
 You should now have C# scripts in `/Assets/RosMessages` in your Unity Project. 
