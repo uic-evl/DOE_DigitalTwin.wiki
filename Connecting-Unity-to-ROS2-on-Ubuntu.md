@@ -7,9 +7,12 @@ To connect ROS2 to Unity on Ubuntu, you will need to do some setup both in Unity
 2. **Create a workspace.** 
 * In ROS, a workspace is just a directory that holds all of the different packages for your project. You can create this with `mkdir unity_connector_ws`.
 3. **Add the [ROS TCP Endpoint package](https://github.com/Unity-Technologies/ROS-TCP-Endpoint/tree/main-ros2) to your workspace.**
-* In `unity_connector_ws`, create a `src` folder.
-* Clone the ROS TCP Endpoint repository to the src folder. **Make sure you clone the `main-ros2` branch**
-`git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git`
+  * In `unity_connector_ws`, create a `src` folder.
+  * Clone the ROS TCP Endpoint repository to the src folder. **Make sure you clone the `main-ros2` branch by running 
+    the following command:**
+
+    `git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git`
+
 4. **Build the package** by running `colcon build` in the `unity_connector_ws` folder.
 5. **Source the installation** with `source install/setup.bash`
 
