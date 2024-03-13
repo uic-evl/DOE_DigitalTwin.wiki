@@ -87,16 +87,21 @@ public class ROSSubscriber : MonoBehaviour
 ```
 Copy paste this code into your `ROSSubscriber.cs` script. 
 
-For this example, I'm going to use ROS's demo nodes. Your ROS2 installation should come with some demo nodes. Specifically, we want the `talker` demo node. You can run this node with `ros2 run demo_nodes_cpp talker`. This will run a node that publishes to the topic `/chatter`. You can see the details of `/chatter` with `ros2 topic info /chatter -v`. Notice that the "Topic Type" is `std_msgs/msg/String`. This means the message declaration for this topic will be in the ROS2 common interfaces repo, in the `/std_msg/msg` folder in the `String.msg` file.
+For this example, I'm going to use ROS's demo nodes. Your ROS2 installation should come with some demo nodes. Specifically, we want the `talker` demo node. Open a new window in 'wsl' and run this node with `ros2 run demo_nodes_cpp talker`. This will run a node that publishes to the topic `/chatter`. You can see the details of `/chatter` with `ros2 topic info /chatter -v`. Notice that the "Topic Type" is `std_msgs/msg/String`. This means the message declaration for this topic will be in the ROS2 common interfaces repo, in the `/std_msg/msg` folder in the `String.msg` file.
 
 This means that, if you have built the msg files in `/std_msg` in Unity, there will now be C# scripts in `/Assets/RosMessages/Std/msg`. One of these should be `StringMsg.cs`.  
 
-On the third line of the above basic script, you will see the line `using RosMessageTypes.Std;` This is what allows us to access teh C# classes for the message types we want to use, and built using the `ROS Message Browser`. To add other folders with the C# scripts for other messages, you can add another `using` statement, in the format `using RosMessageTypes.<name_of_folder>;`. 
+On the third line of the above basic script, you will see the line `using RosMessageTypes.Std;` This is what allows us to access the C# classes for the message types we want to use, and built using the `ROS Message Browser`. To add other folders with the C# scripts for other messages, you can add another `using` statement, in the format `using RosMessageTypes.<name_of_folder>;`. 
 
 Now, we need to set up a Subscriber GameObject:
 1. Create an empty GameObject named "Subscriber".
-2. Add the `ROSSubscriber.cs` script to this GameObject.
+2. Click on "Subscriber". A 'Inspector' tab should open on the right, with a `Transform` property being the only thing listed. Navigate to `/Assets/ROSSubscriber` and drag and drop the file into the empty space below the Transform property, thereby adding the `ROSSubscriber.cs` script to this GameObject.
 3. In the `Topic Name:` field of your "ROS Subscriber" component of your "Subscriber" object, write `chatter`. This is the name of the topic we wish to subscribe to. 
+
+You should now have a Subscriber object with the following properties:
+
+  ![Screenshot 2024-03-13 151759](https://github.com/uic-evl/digital-twin/assets/93362699/d9cc2b04-014f-4d07-9de9-564a9676bd69)
+
 
 ## Connecting to ROS2
 
