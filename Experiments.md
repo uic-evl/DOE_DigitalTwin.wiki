@@ -19,15 +19,15 @@
 
 ## Phase 3: Digital Twin
 ### 3A: Mirroring
-|               |Windows 11           |Windows 10|Ubuntu|Mac   |      |        |
-|---------------|---------------------|----------|------|------|------|--------|
-|Unity          |                     |          |      |      |      |        |
-|Unreal         |                     |          |      |      |      |        |
-|Omniverse      |                     |          |      |      |      |        |
+|               |Windows 11           |Windows 10|Ubuntu|Mac   |
+|---------------|---------------------|----------|------|------|
+|Unity          |                     |          |      |      |
+|Unreal         |                     |          |      |      |
+|Omniverse      |                     |          |      |      |
 ### 3B: Control
-|               |Windows 11           |Windows 10|Ubuntu|Mac   |      |        |
-|---------------|---------------------|----------|------|------|------|--------|
-|Unity          |                     |          |      |      |      |        |
-|Unreal         |                     |          |      |      |      |        |
-|Omniverse      |                     |          |      |      |      |        |
+|               |Windows 11           |Windows 10|Ubuntu|Mac   |
+|---------------|---------------------|----------|------|------|
+|Unity          |                     |          |      |      |
+|Unreal         |                     |          |      |      |
+|Omniverse      |                     |          |      |      |
 
