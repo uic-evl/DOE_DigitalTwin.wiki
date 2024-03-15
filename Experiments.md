@@ -10,11 +10,11 @@
 
 ## Phase 2: Communication
 
-|               |Windows 11            |Windows 10|Ubuntu|Mac   |      |        |
-|---------------|----------------------|----------|------|------|------|--------|
-|Robot to machine|                      |          |      |      |      |        |
-|Robot to machine ROS2|                      |          |      |      |      |        |
-|Machine ROS2 to XR app|                      |          |      |      |      |        |
-|Robot to XR app|                      |          |      |      |      |        |
+|               |Windows 11            |Windows 10|Ubuntu|Mac   |
+|---------------|----------------------|----------|------|------|
+|Robot to machine|                      |          |      |      |
+|Robot to machine ROS2|                      |          |      |      |
+|Machine ROS2 to XR app|                      |          |      |      |
+|Robot to XR app|                      |          |      |      |
 
 
