@@ -1,8 +1,13 @@
+# Digital Twin Experiments
+
+As we investigate the creation of a VR digital twin, we are testing many different methods. 
+
+
 ## Phase 1: Machine Set-Up
 
 |               |Windows 11             |Windows 10|Ubuntu|Mac   |
 |---------------|-----------------------|----------|------|------|
-|Run Unity      |                       |          |      |      |
+|Run Unity      |           	&#x2705;            |          |      |      |
 |Run Unreal     |                       |          |      |      |
 |Run Omniverse  |                       |          |      |      |
 |Supports VR/AR |                       |          |      |      |
