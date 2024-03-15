@@ -56,12 +56,16 @@ Once all of the basic communication infrastructure has been affirmed, we need to
 |Omniverse      |                     |          |      |      |
 
 ### Notes
-* We are focusing our efforts here on the iRobot Create3s, as they are 
+* We are focusing our efforts here on the iRobot Create3s, as they are the hardware available in the EVL. 
 
 ### Ongoing in this Phase
-* Are we able to share virtual world coordinates between XR App and the ROS2 Create3 simulator?
+* Are we able to share virtual world coordinates between XR App and the ROS2 Create3 simulator(gazebo)?
 
 ## 4: VAM-HRI
+
+Once we are able to create a reasonable sophisticated digital twin of a given robot, we can begin to develop XR applications for human-robot interaction. 
+
+
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
 |Unity          |                     |          |      |      |
