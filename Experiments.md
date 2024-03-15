@@ -33,24 +33,33 @@ Next, there are a handful of communication steps that must be satisfied for this
 
 ### Notes
 * Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works. 
+* We have only achieved connection to the robots on our own wifi network, supplied by a minirouter. 
 
 ### Ongoing in this Phase
-* Is XR development supported on Linux?
-* Do we have a Linux/Mac machine powerful enough to run Unreal and/or XR development apps?
+* How does ROS2 networking work on Mac?
 
 ## Phase 3: Digital Twin
-### 3A: Mirroring
+
+Once all of the basic communication infrastructure has been affirmed, we need to make sure we can actually visualize/simulate the robots in our VR app of choice. This step begins to incorporate broader considerations, such as deciding between direct models of the robot, or abstracted representations. 
+
+### 3A: Mirroring (Bot -> XR App)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
 |Unity          |                     |          |      |      |
 |Unreal         |                     |          |      |      |
 |Omniverse      |                     |          |      |      |
-### 3B: Control
+### 3B: Control (XR App -> Bot)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
 |Unity          |                     |          |      |      |
 |Unreal         |                     |          |      |      |
 |Omniverse      |                     |          |      |      |
+
+### Notes
+* We are focusing our efforts here on the iRobot Create3s, as they are 
+
+### Ongoing in this Phase
+* Are we able to share virtual world coordinates between XR App and the ROS2 Create3 simulator?
 
 ## 4: VAM-HRI
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
