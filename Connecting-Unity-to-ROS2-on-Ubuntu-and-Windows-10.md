@@ -1,9 +1,9 @@
 # Package Installation
-To connect ROS2 to Unity on Ubuntu, you will need to do some setup both in Unity and for ROS2. You should reference [Unity's setup instructions](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros-environment) in addition to this guide if you need more detail. 
+To connect ROS2 to Unity, you will need to do some setup both in Unity and for ROS2. You should reference [Unity's setup instructions](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros-environment) in addition to this guide if you need more detail. 
 
 ## ROS2 
 1. **Make sure you have ROS2 installed.** 
-* You can install ROS2 by [by following this guide.](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+* You can install ROS2 for [Ubuntu](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) or [Windows 10.](https://docs.ros.org/en/crystal/Installation/Windows-Install-Binary.html)
 2. **Create a workspace.** 
 * In ROS, a workspace is just a directory that holds all of the different packages for your project. You can create this with `mkdir unity_connector_ws`.
 3. **Add the [ROS TCP Endpoint package](https://github.com/Unity-Technologies/ROS-TCP-Endpoint/tree/main-ros2) to your workspace.**
@@ -14,11 +14,12 @@ To connect ROS2 to Unity on Ubuntu, you will need to do some setup both in Unity
     `git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git`
 
 4. **Build the package** by running `colcon build` in the `unity_connector_ws` folder.
-5. **Source the installation** with `source install/setup.bash`
+5. **Source the installation** with `source install/setup.bash`(Linux) or `call install/setup.bash`(Windows)
+
 
 Once you have the package installed, run the TCP endpoint with:
 `ros2 run ros_tcp_endpoint default_server_endpoint --ros-args -p ROS_IP:=<your IP address>`
-* `ROS_IP` should be set to the IP of your machine. You can find this with `ifconfig`. Or, if you are using WSL, `wsl hostname -I` in a Powershell Terminal to find the IP ADDRESS of YOUR MACHINE.
+* `ROS_IP` should be set to the IP of your machine. You can find this with `ifconfig`(Linux) or `ipconfig`(Windows). Or, if you are using WSL, `wsl hostname -I` in a Powershell Terminal to find the IP ADDRESS of YOUR MACHINE.
 * Make sure you have run `source install/setup.bash` in the workspace folder (in this case, `unity_connector_ws`).
 * If you are using Windows 10, `call install\setup.bat` instead
 
