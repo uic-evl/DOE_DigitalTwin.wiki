@@ -42,6 +42,8 @@ Next, there are a handful of communication steps that must be satisfied for this
 
 Once all of the basic communication infrastructure has been affirmed, we need to make sure we can actually visualize/simulate the robots in our VR app of choice. This step begins to incorporate broader considerations, such as deciding between direct models of the robot, or abstracted representations. 
 
+As we handle increasingly sophisticated robots, this step will include familiarizing ourselves with increasingly complex sensors and input data. 
+
 ### 3A: Mirroring (Bot -> XR App)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
