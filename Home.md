@@ -1,5 +1,7 @@
 # Welcome to the EVL Digital Twin Wiki
 
+Here, you will find more detailed documentation about specific efforts and projects. 
+
 ## Pages
 * [Connecting Unity to ROS2 on Ubuntu and Windows 10](https://github.com/uic-evl/digital-twin/wiki/Connecting-Unity-to-ROS2-on-Ubuntu-and-Windows-10)
      * Detailed instructions on how to set up a basic connection between ROS2 and a Unity Application. 
