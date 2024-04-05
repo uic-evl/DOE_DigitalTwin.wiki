@@ -1,5 +1,5 @@
 
-We want to enhance the iRobot Roombas and to do so we need to connect a Raspberry Pi to it which connects to the Luxonis camera. The Raspberry Pi's are new they do not have any software on them, so they are all blank. Therefore, we would need to flash the Raspberry Pi so that is has the correct software. So far, we have worked with a Raspberry Pi 5 and 2. We used a Pi 2 judt to test our software while the Pi5 is unavailable, but integrating the Pi5 is the final goal. At the moment we got the Raspberry Pi 2 to work as that is what we started off with.  Right now, we are troubleshooting through the Raspberry Pi 5 as we want to use a new Raspberry Pi 5.
+We want to enhance the iRobot Roombas and to do so we need to connect a Raspberry Pi to it which connects to the Luxonis camera. The Raspberry Pi's are new they do not have any software on them, so they are all blank. Therefore, we would need to flash the Raspberry Pi so that is has the correct software. So far, we have worked with a Raspberry Pi 5 and 2. We used a Pi 2 just to test our software while the Pi5 is unavailable, but integrating the Pi5 is the final goal. At the moment we got the Raspberry Pi 2 to work as that is what we started off with.  Right now, we are troubleshooting through the Raspberry Pi 5 as we want to use a new Raspberry Pi 5.
 
 `How to flash a blank Raspberry Pi:`
 
