@@ -23,6 +23,8 @@ Once you have the package installed, run the TCP endpoint with:
 * Make sure you have run `source install/setup.bash` in the workspace folder (in this case, `unity_connector_ws`).
 * If you are using Windows 10, `call install\setup.bat` instead
 
+If you expect to connect to the Create3 hardware, you will likely run into a ROS2 QoS error, due to incompatible default QoS profiles between Unity's ROS2 TCP Endpoint and the ROS2 nodes on the Create3. To fix this issue, add the line `qos_profile.reliability = QoSReliabilityPolicy.BEST_EFFORT` to line 48 of `ROS-TCP-Endpoint\ros_tcp_endpoint\subscriber.p` in the `src` directory of your ROS workspace. 
+    * Rebuild this package with `colcon build` and `source install/setup.bash`
 
 ## Unity
 1. **Make sure you have the Unity Editor installed** with a version greater than **2020.**
