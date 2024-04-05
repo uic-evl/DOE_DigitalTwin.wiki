@@ -15,3 +15,8 @@ https://linuxhandbook.com/docker-permission-denied/
 When running the docker image make sure you have depthai-ros instead of depthai_ros as incorrectly stated in the first link above
 
 Now follow this: https://docs-beta.luxonis.com/software/ros/depthai-ros/driver/
+
+Next steps:
+Create a mount for the camera and PI's
+Get data from camera to ROS2 system
+
