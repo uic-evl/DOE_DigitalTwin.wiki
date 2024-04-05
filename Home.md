@@ -8,5 +8,6 @@ Here, you will find more detailed documentation about specific efforts and proje
 * [Experiments](https://github.com/uic-evl/digital-twin/wiki/Experiments)
      * Records of progress across VR platforms and operating systems. 
 * [Luxonis Camera addition to Roomba](https://github.com/uic-evl/digital-twin/wiki/Luxonis-Camera-Gazebo-Addition-to-Roomba)
+     * Luxonis camera information 
 * [Raspberry Pi](https://github.com/uic-evl/digital-twin/wiki/Raspberry-Pi)
-     * How to use and set up Raspberry Pi.
+     * How to use and set up Raspberry Pi with adding Luxonis camera
