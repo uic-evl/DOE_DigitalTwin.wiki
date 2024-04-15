@@ -11,7 +11,7 @@ First, we need at least one machine of each OS that is capable of everything lis
 |               |Windows 11             |Windows 10|Ubuntu|Mac   |
 |---------------|-----------------------|----------|------|------|
 |Run Unity      |&#x2705;|&#x2705;|&#x2705;|      |
-|Run Unreal     |&#x2705;| &#x2705;|      |
+|Run Unreal     |&#x2705;| &#x2705;|&#x2705;|
 |Run Omniverse  |&#x2705;|&#x2705;|      |      |
 |Supports VR/AR |&#x2705;|&#x2705;|      |      |
 |Connect to Wifi|&#x2705;|&#x2705;|&#x2705;|      |
