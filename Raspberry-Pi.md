@@ -19,4 +19,5 @@ We want to enhance the iRobot Roombas and to do so we need to connect a Raspberr
 6. The Raspberry Pi 2 should boot up, you will be asked to choose a language and then asked to make a password.
 
 `Connecting Raspberry Pi 5 to Roomba:`
+
 At the moment we are figuring how to connect the Raspberry Pi 5 to the iRobot Roomba because the iRobot Roomba only supports Ubuntu 22 while the Raspberry Pi can only run Ubuntu 23.
