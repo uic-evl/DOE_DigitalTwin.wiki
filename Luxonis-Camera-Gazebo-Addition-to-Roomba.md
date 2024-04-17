@@ -1,5 +1,7 @@
 In order to extend the Roomba's capabilities we will see whether we can attach the `OAK-D LITE Luxonis` Camera to the Roomba. 
 
+This video can be a helpful tutorial: [https://www.youtube.com/watch?v=bXQM9byBA6o](https://www.youtube.com/watch?v=bXQM9byBA6o)
+
 # Hardware
 
 To set up your computer and the camera, follow the instructions here: [https://docs.luxonis.com/en/latest/pages/tutorials/first_steps/](https://docs.luxonis.com/en/latest/pages/tutorials/first_steps/)
