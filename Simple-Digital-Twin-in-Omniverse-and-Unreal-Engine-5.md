@@ -9,23 +9,23 @@ This guide walks you through setting up a simple digital twin of the Elephant Ro
 All machines must be on the same wifi network.
 
 Task Summary: 
-Omniverse Setup
-Nucleus Setup
-Isaac Sim Scene Setup
-Robot Files 
-Robot Descriptor 
-Python Scripts
-Arm Code
-Unreal Engine Connector
+1. Omniverse Setup
+<br>&nbsp;a. Nucleus Setup
+2. Isaac Sim Scene Setup
+<br>&nbsp;a. Robot Files 
+<br>&nbsp;b. Robot Descriptor 
+<br>&nbsp;c. Python Scripts
+3. Arm Code
+4. Unreal Engine Connector
 
 ## Omniverse Setup
 
 The main engine driving this digital twin application is NVIDIA Omniverse. 
 
-* Step 1: Download Omniverse
-	* If you don’t already have one, you will need to create an NVIDIA Developer account
-* Step 2: Create Local Nucleus
-	* a) local nucleus
+* Step 1: [Download Omniverse](https://www.nvidia.com/en-us/omniverse/download/)
+	* If you don’t already have one, you will need to create an NVIDIA Developer account.
+* Step 2: Create Nucleus
+	* a) Local Nucleus
 		* You can leave the local data path as the default
 		* Create a username and password. This can be anything you want, but you will need the username and password later, so make sure to record it.
 		* For this guide, username is `admin` and password is `admin`
