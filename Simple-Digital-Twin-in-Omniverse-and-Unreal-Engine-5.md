@@ -30,6 +30,10 @@ The main engine driving this digital twin application is NVIDIA Omniverse.
 		* Create a username and password. This can be anything you want, but you will need the username and password later, so make sure to record it.
 		* For this guide, username is `admin` and password is `admin`
 		* We now have a nucleus folder called “localhost”. This is where we will store the USD scene file to open in Isaac Sim and Unreal Engine. 
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/Step%202A.png|alt=Add localhost Nucleus]]
+
+
 	* b) remote nucleus
 		* To connect to this nucleus from another machine, you will need to add another user. To do this, open `localhost:3080` in your browser on the host computer. 
 	* First, click the enable sharing button to allow remote connections
