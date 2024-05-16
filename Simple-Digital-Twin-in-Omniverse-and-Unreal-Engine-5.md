@@ -10,11 +10,11 @@ All machines must be on the same wifi network. If you do not wish to use multipl
 
 Task Summary: 
 1. Omniverse Setup
-<br>&nbsp;a. Nucleus Setup
+   1. Nucleus Setup
 2. Isaac Sim Scene Setup
-<br>&nbsp;a. Robot Files 
-<br>&nbsp;b. Robot Descriptor 
-<br>&nbsp;c. Python Scripts
+   1. Robot Files 
+   2. Robot Descriptor 
+   3. Python Scripts
 3. Arm Code
 4. Unreal Engine Connector
 
@@ -22,28 +22,40 @@ Task Summary:
 
 The main engine driving this digital twin application is NVIDIA Omniverse. 
 
-* Step 1: [Download Omniverse](https://www.nvidia.com/en-us/omniverse/download/)
-	* If you don’t already have one, you will need to create an NVIDIA Developer account.
-* Step 2: Create Nucleus
-	* a) Local Nucleus
-		* You can leave the local data path as the default
-		* Create a username and password. This can be anything you want, but you will need the username and password later, so make sure to record it.
-		* For this guide, username is `admin` and password is `admin`
-		* We now have a nucleus folder called “localhost”. This is where we will store the USD scene file to open in Isaac Sim and Unreal Engine. 
+Step 1: [Download Omniverse](https://www.nvidia.com/en-us/omniverse/download/)
+* If you don’t already have one, you will need to create an NVIDIA Developer account.
+
+Step 2: Create Nucleus
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/Step%202A.png|alt=Add localhost Nucleus]]
 
-	* b) remote nucleus
-		* To connect to this nucleus from another machine, you will need to add another user. To do this, open `localhost:3080` in your browser on the host computer. 
-	* First, click the enable sharing button to allow remote connections
-		* Make sure to click to allow creating new accounts
-		* You will probably have to allow network stuff 
-	* Next, navigate to the “Exchange” tab of the Omniverse Launcher and install “Nucleus Navigator”. 
-	* In the Nucleus Navigator, right click on the “localhost” directory, and click on “Administration”. You will not see this option if you are not using the Nucleus Navigator app installed from Exchange. 
-	* In the Administration menu, click on “Users”, then “Add User”
-	* Create a new user. Here, we will name the new user “client”
-	* Click on the client in the Users menu, click “Grant Admin Access”, then click “Invite User”. 
-		* This will copy a link to your clipboard. Paste it into a browser. On this page, set a password for the new user.
+1. Create a **Local Nucleus** with the button above
+    * You can leave the local data path as the default
+2. Create a username and password. This can be anything you want, but you will need the username and password later, so make sure to record it.
+
+We now have a nucleus folder called "localhost". This is where we will store the USD scene file to open in Isaac Sim and Unreal Engine. 
+
+Step 3: Configure a **Remote Nucleus**
+
+To connect to this nucleus from another machine, you will need to add another user. 
+1. Open `localhost:3080` in your browser on the host computer. 
+2. Click the enable sharing button to allow remote connections
+   * Make sure to click to allow creating new accounts
+   * You will need to allow some network pop-ups.
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/step%202B%20sharing.png|alt=Enable remote connections]]
+
+3. Navigate to the "Exchange" tab of the Omniverse Launcher and install "Nucleus Navigator". 
+   1. In the Nucleus Navigator, right click on the "localhost" directory, and click on "Administration". **You will not see this option if you are not using the Nucleus Navigator app installed from Exchange.** 
+   2. In the Administration menu, click on “Users”, then “Add User”
+   3. Create a new user. Here, we will name the new user “client”
+   4. Click on the client in the Users menu, click "Grant Admin Access", then click "Invite User". This will copy a link to your clipboard.
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/2B%20Users.png|alt=Nucleus User Administration]]
+
+   5. Paste the link into a browser. On this page, set a password for the new user.
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/2B%20password.png|alt=New User Password Page]]
 
 We now have a remotely accessible Omniverse Nucleus with two users, one for the host and one for the client. We will connect the client later. For now, we will move on to the Issac Sim setup on the host machine.
 
