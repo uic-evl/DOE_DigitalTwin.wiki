@@ -6,7 +6,7 @@ This guide walks you through setting up a simple digital twin of the Elephant Ro
 * A Win11 computer with Unreal Engine 5.3, NVIDIA Omniverse, Isaac Sim, and the Unreal Omniverse 5.3 Connector installed. This will be the client computer
 * An Elephant Robotics arm
 
-All machines must be on the same wifi network.
+All machines must be on the same wifi network. If you do not wish to use multiple computers, you can ignore the remote Nucleus connection setup, and connect Isaac Sim and Unreal to the same localhost Nucleus. 
 
 Task Summary: 
 1. Omniverse Setup
