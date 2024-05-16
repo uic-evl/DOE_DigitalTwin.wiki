@@ -33,7 +33,6 @@ The main engine driving this digital twin application is NVIDIA Omniverse.
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/Step%202A.png|alt=Add localhost Nucleus]]
 
-
 	* b) remote nucleus
 		* To connect to this nucleus from another machine, you will need to add another user. To do this, open `localhost:3080` in your browser on the host computer. 
 	* First, click the enable sharing button to allow remote connections
