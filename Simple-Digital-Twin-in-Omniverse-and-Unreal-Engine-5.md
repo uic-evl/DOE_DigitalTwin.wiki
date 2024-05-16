@@ -61,15 +61,13 @@ We now have a remotely accessible Omniverse Nucleus with two users, one for the 
 
 ## Isaac Sim
 
-Isaac Sim is a robotics simulator within the Omniverse ecosystem. Before we can set up our stage in Issac Sim, we need to download some files. 
+Isaac Sim is a robotics simulator within the Omniverse ecosystem. In Isaac Sim we will create a USD stage to hold our robot, and this USD file will communicate with the robot and connect to Unreal. 
 
-To make the remote access simpler, we are going to save all the necessary files locally on each machine. Create a folder on the C drive named “Omniverse_Files”. 
-
-
+Before we can set up our stage in Issac Sim, we need to download some files. To make the remote access simpler, we are going to save all the necessary files locally on each machine. Create a folder on the C drive named "Omniverse_Files". 
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder.
-2. Download `vr_input.py` and `vr_ur.py` from this repo and add to the Omniverse_Files folder. 
-3. Download the `robot_data` folder from this repo and add to the Omniverse_Files folder
+2. Download `vr_input.py` and `vr_ur.py` from [our repository](https://github.com/uic-evl/digital-twin/tree/main/Omniverse_ER/demo_files) and add to the `Omniverse_Files` folder. 
+3. Download the `robot_data` folder from [our repository](https://github.com/uic-evl/digital-twin/tree/main/Omniverse_ER/demo_files) and add to the `Omniverse_Files` folder
 
 We can now set the stage in Isaac Sim. Launch Isaac Sim from the Omniverse Launcher. 
 
@@ -80,33 +78,50 @@ We can now set the stage in Isaac Sim. Launch Isaac Sim from the Omniverse Launc
 > * Zoom: Scroll Wheel
 > * Focus on selected object: F
 
-1. Go to Isaac Utils > URDF Importer. 
-    <br>&nbsp;a. Under import, set the “Input File” to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf.`
-    <br>&nbsp;b. Output Directory should be “(same as source)”
-    <br>&nbsp;c. If it is not checked, check “Create Physics Scene” in the Input Options. 
-    <br>&nbsp;d. We need to update the velocity values in the URDF file. Open the URDF you are going to import in a text editor. 
-    <br>&nbsp;e. Use ctrl + f to Find and Replace `velocity = “0”`with `velocity = “1”`
-    <br>&nbsp;f. Import the URDF into Isaac Sim
-2. Add a ground plane in from Create > Physics > Ground Plane
-3. If there is not already a light on the stage, add one from Create > Light > Dome Light. 
-4. Arm Articulation Root Setup
-    7. Expand the “firefighter” robot arm object, and click on “joint1”
-    8. Find the “Articulation Root” under “Physics” in the “Properties” panel, and remove it. 
-    9. Click on “firefighter”, and click “Add” under the “Properties” panel, and Add > Physics > Articulation Root. 
-5. Create Robot Description File
-    10. Open Isaac Utils > Lula Robot Description Editor. This is where we will set up and save the `robot_description.yaml` file.
-    11. Open Isaac Utils > Workflows > Articulation Inspector. This will help us identify the location of joints. 
-    12. Press the play button on the far left to start the simulation, and under “Select Articulation” on the two windows, select  “/World/firefighter”. 
-    13. In the Lula Robot Description Editor, in the Command Panel, set all the joints to “Active Joint”
-    14. Create Collision Spheres for each joint 
-        1. In the Selection Panel, under Select Link, start by selecting “joint1”
-        2. In the Stage panel, expand “joint1”. Notice that the name of the joint for this object is “joint2_to_joint1”. In the Articulation Inspector, you can use the sliders to move “joint2_to_joint1” so that you can identify where it is. 
-        3. Set the joint back to 0 in the Articulation Inspector. 
-        4. Back in the Lula Robot Description Editor, go to the Link Sphere Editor.
-        5. Expand the “Add Sphere”, “Scale Spheres in Link”, and “Clear Spheres in Link” dropdowns.
-        6. Add a sphere to “joint1”, using the Viewport gizmos and “Scale Spheres in Link” button to position. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (as shown in the image).
-        7. Repeat this process for all of the joints in the “Select Link” field. If you are using the Articulation Inspector to identify joints, make sure you reset them all to 0 before you place a sphere. If your robot is not in the default position, but the joint positions all appear as “1”, click “REFRESH” under “Update controllers” with a joint selected in the Stage panel. Be careful to not move the joints too much, or you may break the physics simulation. 
-        8. You should end up with something like this:
+Step 1: Add Objects to Scene
+1. Import robot URDF with "Isaac Utils > URDF Importer". 
+   * Under import, set the “Input File” to `C\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf.`
+   * Output Directory should be "(same as source)"
+   * If it is not checked, check "Create Physics Scene" in the Input Options. 
+   * Import the URDF.
+2. Update the velocity values in the URDF file. 
+   1. Open the URDF you imported in a text editor. 
+   2. Use ctrl + f to Find and Replace `velocity = "0"` with `velocity = "1"`
+3. Add a ground plane in from Create > Physics > Ground Plane
+4. If there is not already a light on the stage, add one from Create > Light > Dome Light. 
+
+Step 2: Arm Articulation Root Setup
+1. Expand the "firefighter" robot arm object, and click on "joint1"
+2. Find the "Articulation Root" under "Physics" in the "Properties" panel, and remove it. 
+3. Click on "firefighter", and click "Add" under the "Properties" panel, and "Add > Physics > Articulation Root". 
+ 
+Step 3: Create Robot Description File
+1. Open "Isaac Utils > Lula Robot Description Editor". This is where we will set up and save the `robot_description.yaml` file.
+2. Open "Isaac Utils > Workflows > Articulation Inspector". This will help us identify the location of joints. 
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20AB.png|alt=Robot Description Editor]]
+
+3. Press the play button on the far left to start the simulation, and under "Select Articulation" on the two windows, select  "/World/firefighter". 
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20C.png|alt=Robot Description Editor when simulation is active]]
+
+4. In the Lula Robot Description Editor, in the Command Panel, set all the joints to "Active Joint".
+5. Create Collision Spheres for each joint 
+   1. In the Selection Panel, under Select Link, start by selecting "joint1".
+   2. In the Stage panel, expand "joint1". Notice that the name of the joint for this object is "joint2_to_joint1". In the Articulation Inspector, you can use the sliders to move "joint2_to_joint1" so that you can identify where it is. 
+   3. Set the joint back to 0 in the Articulation Inspector. 
+   4. Back in the Lula Robot Description Editor, go to the Link Sphere Editor.
+   5. Expand the "Add Sphere", "Scale Spheres in Link", and "Clear Spheres in Link" dropdown menus.
+   6. Add a sphere to “joint1”, using the Viewport gizmos and “Scale Spheres in Link” button to position. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (examples below).
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EVI.png|alt=Adding Spheres to Joints]]
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EV%20III.png|alt=Adding Spheres to Joints]]
+
+   7. Repeat this process for all of the joints in the "Select Link" field. If you are using the Articulation Inspector to identify joints, make sure you reset them all to 0 before you place a sphere. If your robot is not in the default position, but the joint positions all appear as 1, click "REFRESH" under “Update controllers” with a joint selected in the Stage panel. Be careful to not move the joints too much, or you may break the physics simulation. 
+   8. You should end up with something like this:
+
+
+
     15. In the Lula Robot Description Editor, set the Output file under the “Export Robot Description File” to “C:\Omniverse_Files\robot_data\robot_description.yaml”
         9. Double check in the file explorer that the file saved. 
     16. Stop the simulation
