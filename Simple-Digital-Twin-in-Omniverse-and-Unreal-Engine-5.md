@@ -35,13 +35,13 @@ Step 2: Create Nucleus
 
 1. Create a **Local Nucleus** with the button above
     * You can leave the local data path as the default
-2. Create a username and password. This can be anything you want, but you will need the username and password later, so make sure to record it.
+2. Create a username and password. This can be anything you want, but you will need the username and password later, so _make sure to record it_.
 
 We now have a nucleus folder called "localhost". This is where we will store the USD scene file to open in Isaac Sim and Unreal Engine. 
 
 Step 3: Configure a **Remote Nucleus**
 
-To connect to this nucleus from another machine, you will need to add another user. 
+To connect to this nucleus from another machine, you will need to _add another user_. 
 1. Open `localhost:3080` in your browser on the host computer. 
 2. Click the enable sharing button to allow remote connections
    * Make sure to click to allow creating new accounts
@@ -53,7 +53,7 @@ To connect to this nucleus from another machine, you will need to add another us
    1. In the Nucleus Navigator, right click on the "localhost" directory, and click on "Administration". **You will not see this option if you are not using the Nucleus Navigator app installed from Exchange.** 
    2. In the Administration menu, click on “Users”, then “Add User”
    3. Create a new user. Here, we will name the new user “client”
-   4. Click on the client in the Users menu, click "Grant Admin Access", then click "Invite User". This will copy a link to your clipboard.
+   4. Click on the client in the Users menu, click "Grant Admin Access", then click "Invite User". This will copy a link to your _clipboard_.
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/2B%20Users.png|alt=Nucleus User Administration]]
 
@@ -67,7 +67,7 @@ We now have a remotely accessible Omniverse Nucleus with two users, one for the 
 
 Isaac Sim is a robotics simulator within the Omniverse ecosystem. In Isaac Sim we will create a USD stage to hold our robot, and this USD file will communicate with the robot and connect to Unreal. 
 
-Before we can set up our stage in Issac Sim, we need to download some files. To make the remote access simpler, we are going to save all the necessary files locally on each machine. Create a folder on the C drive named "Omniverse_Files". 
+Before we can set up our stage in Issac Sim, we need to download some files. To make the remote access simpler, we are going to save all the necessary files locally on _each_ machine. **Create a folder on the C drive named "Omniverse_Files". **
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder.
 2. Download `vr_input.py` and `vr_ur.py` from [our repository](https://github.com/uic-evl/digital-twin/tree/main/Omniverse_ER/demo_files) and add to the `Omniverse_Files` folder. 
@@ -143,8 +143,8 @@ Step 4: Add Python Scripts
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20CII.png|alt=Identify End Effector]]
 
-    3. On line 101, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
-    4. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
+    3. On **line 101**, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
+    4. On **line 102**, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
 4. Setting the IK target.
        * The IK target will be the object that the arm follows. This can either be the end effector, or a disconnect object. For this guide, we will use a target cube. 
    1. Create a cube with "Create > Mesh > Cube". Drag the Cube up to "firefighter” to make it a child object. 
