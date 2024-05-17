@@ -1,6 +1,6 @@
 # Welcome to the EVL Digital Twin Wiki
 
-Here, you will find more detailed documentation about specific efforts and projects. 
+Here, you will find more detailed documentation about specific efforts done and projects. 
 
 ## Pages
 * [Connecting Unity to ROS2 on Ubuntu and Windows 10](https://github.com/uic-evl/digital-twin/wiki/Connecting-Unity-to-ROS2-on-Ubuntu-and-Windows-10)
@@ -16,4 +16,4 @@ Here, you will find more detailed documentation about specific efforts and proje
 * [ROS Installation](https://github.com/uic-evl/digital-twin/wiki/ROS-Installation)
      * Instructions for installing ROS/ROS2 on Windows or Linux
 * [Simple Digital Twin in Omniverse and Unreal Engine 5](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)
-     * Detailed instructions on how to set up a basic digital twin of an Elephant Robotics arm in Isaac Sim and Unreal
+     * Detailed instructions on how to set up a basic digital twin of an Elephant Robotics arm in Isaac Sim and Unreal Engine 5
