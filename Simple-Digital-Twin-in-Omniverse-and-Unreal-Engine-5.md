@@ -1,12 +1,12 @@
 ## Overview
 
-This guide walks you through setting up a simple digital twin of the Elephant Robotics MyArm300 or Cobot280 using NVIDIA Omniverse and the Unreal Engine on Windows 11. In this configuration, you will need: 
+This guide walks you through setting up a simple digital twin of the Elephant Robotics MyArm300 or Cobot280 using NVIDIA Omniverse and the Unreal Engine 5 on Windows 11. In this configuration, you will need: 
 
-* A Win11 computer with NVIDIA Omniverse and Isaac Sim installed. This will be the host computer. 
-* A Win11 computer with Unreal Engine 5.3, NVIDIA Omniverse, Isaac Sim, and the Unreal Omniverse 5.3 Connector installed. This will be the client computer
+* A Win11 computer with NVIDIA Omniverse and Isaac Sim installed. This will be the _host_ _computer_. 
+* A Win11 computer with Unreal Engine **5.3**, NVIDIA Omniverse, Isaac Sim, and the Unreal Omniverse 5.3 Connector installed. This will be the client computer.
 * An Elephant Robotics arm
 
-All machines must be on the same wifi network. If you do not wish to use multiple computers, you can ignore the remote Nucleus connection setup, and connect Isaac Sim and Unreal to the same localhost Nucleus. 
+All machines must be on the _same wifi network_. If you do not wish to use multiple computers, you can ignore the remote Nucleus connection setup, and connect Isaac Sim and Unreal to the same localhost Nucleus. 
 
 Task Summary: 
 1. Omniverse Setup
