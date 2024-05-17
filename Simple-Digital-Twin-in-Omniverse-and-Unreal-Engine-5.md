@@ -190,6 +190,8 @@ Now, we can begin to connect to the host.
 
 On the arm:
 1. Download `link_<name_of_arm>.py` from this repo
+   * The `mc` variable will hold the communicator for your hardware. Make sure it is being passed the correct port and baud, or the script will not work. 
+   * Make sure the `joint_angles` list has the correct number of angles for your robot (equivalent to the number of motors). 
 2. `pip install zmq`
    * If this does not work, you may need to `sudo apt-get update && sudo apt-get upgrade`
 
@@ -212,6 +214,8 @@ To find IP Address:
 `ifconfig`
 
 Isaac Sim linking script: `python link.py`
+* On the MyArm300 Pi, you can use `PI_PORT` and `PI_BAUD` to get the port and baud. 
+* On the MyCobot280 JN, the port is `/dev/ttyTHS1` and the baud is `1000000`.
 
 It can be useful to test the arm with an ROS2 node
 * Must use ROS2 terminal, or source it in regular terminal with `source /opt/ros/galactic/setup.bash`
@@ -219,4 +223,4 @@ In `colcon_ws/`, run `ros2 launch myarm_300 slider_control.launch.py`
 
 You can mirror the arm in ROS with `ros2 launch myarm_300 mycobot_follow.launch.py`
 > [!CAUTION]
-> Running this node will cause some of the arm's motors to become inoperable, and you will need to fully reboot the system to regain functionality. 
+> Running the `mycobot_follow.launch.py` node will cause some of the arm's motors to become inoperable, and you will need to fully reboot the system to regain functionality. 
