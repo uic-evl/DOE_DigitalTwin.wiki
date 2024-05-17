@@ -1,6 +1,8 @@
 # Digital Twin Experiments
 
-As we investigate the creation of a VR digital twin, we are testing many different methods. Here, we keep track of what is possible across OS platforms (Windows, Linux, Mac) and XR platforms (Unity, Unreal, Omniverse). 
+As we investigate the creation of a VR digital twin, we are testing many different methods. Here, we keep track of what is possible across OS platforms (Windows, Linux, Mac) and XR platforms (Unity, Unreal, Omniverse/Isaac Sim).
+
+ 
 
 **A blank field indicates an untested case.**
 
@@ -8,17 +10,17 @@ As we investigate the creation of a VR digital twin, we are testing many differe
 
 First, we need at least one machine of each OS that is capable of everything listed here. 
 
-|               |Windows 11             |Windows 10|Ubuntu|Mac   |
-|---------------|-----------------------|----------|------|------|
-|Run Unity      |&#x2705;|&#x2705;|&#x2705;|      |
-|Run Unreal     |&#x2705;| &#x2705;|&#x2705;|
-|Run Omniverse  |&#x2705;|&#x2705;|      |      |
-|Supports VR/AR |&#x2705;|&#x2705;|      |      |
-|Connect to Wifi|&#x2705;|&#x2705;|&#x2705;|      |
+|               |Windows 11 |Windows 10|Ubuntu|Mac   |
+|---------------|-----------|----------|------|------|
+|Run Unity      |✅|✅|✅|      |
+|Run Unreal     |✅|✅|✅|
+|Run Omniverse  |✅|✅||      |
+|Supports VR/AR |✅|✅|⚠️ [ALVR](https://github.com/alvr-org/ALVR)   |      |
+|Connect to Wifi|✅|✅|✅|      |
 
 ### Ongoing in this Phase
-* Is XR development supported on Linux?
-* Do we have a Linux/Mac machine powerful enough to run Unreal and/or XR development apps?
+* Is XR development supported on Linux? 
+  * While it is possible through applications like ALVR, the performance is poor, and it is unclear what we can do to improve.  
 
 ## Phase 2: Communication
 
@@ -26,17 +28,19 @@ Next, there are a handful of communication steps that must be satisfied for this
 
 |               |Windows 11            |Windows 10|Ubuntu|Mac   |
 |---------------|----------------------|----------|------|------|
-|Robot to machine|&#x2705;|&#x2705;|&#x2705;|      |
-|Robot to machine ROS2|❌|&#x2705;|&#x2705;|      |
-|Machine ROS2 to XR app|&#x2705;|&#x2705;|&#x2705;|      |
-|Robot to XR app|❌|&#x2705;|&#x2705;|      |
+|Robot to machine|✅|✅|✅|      |
+|Robot to machine ROS2|❌|✅|✅|      |
+|Machine ROS2 to XR app|✅|✅|✅|      |
+|Robot to XR app|❌|✅|✅|      |
 
 ### Notes
 * Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works. 
-* We have only achieved connection to the robots on our own wifi network, supplied by a minirouter. 
+* We have only achieved connection to Create3s on our own wifi network, supplied by a minirouter. 
+* The Elephant Robotics arms can be controlled with a TCP connection to the base station. 
 
 ### Ongoing in this Phase
 * How does ROS2 networking work on Mac?
+* What other communications methods might work better? (TCP, UDP, wired, etc.)
 
 ## Phase 3: Digital Twin
 
@@ -47,21 +51,25 @@ As we handle increasingly sophisticated robots, this step will include familiari
 ### 3A: Mirroring (Bot -> XR App)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |                     | [Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
-|Unreal         |                     |          |      |      |
-|Omniverse      |                     |          |      |      |
+|Unity          |                     |✅[Create 3Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
+|Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
+|Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)|          |      |      |
 ### 3B: Control (XR App -> Bot)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
 |Unity          |                     |          |      |      |
-|Unreal         |                     |          |      |      |
-|Omniverse      |                     |          |      |      |
+|Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
+|Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                    |          |      |      |
 
 ### Notes
-* We are focusing our efforts here on the iRobot Create3s, as they are the hardware available in the EVL. 
+* The Unity connection has only been tested with the Create3s
+* The Omniverse bidirectional method has only been tested with the ER arms. 
 
 ### Ongoing in this Phase
-* Are we able to share virtual world coordinates between XR App and the ROS2 Create3 simulator(gazebo)?
+* Improvements to the Unreal VT UI for the Omniverse/Isaac Sim powered digital twin example.
+* Twinning Create3s in Isaac Sim
+* In-depth exploration of Unity's capabilities. 
+
 
 ## 4: VAM-HRI
 
