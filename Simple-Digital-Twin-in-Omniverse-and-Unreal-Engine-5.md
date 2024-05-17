@@ -53,7 +53,7 @@ To connect to this nucleus from another machine, you will need to _add another u
    1. In the Nucleus Navigator, right click on the "localhost" directory, and click on "Administration". **You will not see this option if you are not using the Nucleus Navigator app installed from Exchange.** 
    2. In the Administration menu, click on “Users”, then “Add User”
    3. Create a new user. Here, we will name the new user “client”
-   4. Click on the client in the Users menu, click "Grant Admin Access", then click "Invite User". This will copy a link to your _clipboard_.
+   4. Click on the client in the Users menu, click "Grant Admin Access", then click "Invite User". This will copy a link to your **clipboard**.
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/2B%20Users.png|alt=Nucleus User Administration]]
 
@@ -143,8 +143,8 @@ Step 4: Add Python Scripts
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20CII.png|alt=Identify End Effector]]
 
-    3. On **line 101**, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
-    4. On **line 102**, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
+    3. On line 101, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
+    4. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
 4. Setting the IK target.
        * The IK target will be the object that the arm follows. This can either be the end effector, or a disconnect object. For this guide, we will use a target cube. 
    1. Create a cube with "Create > Mesh > Cube". Drag the Cube up to "firefighter” to make it a child object. 
@@ -162,11 +162,13 @@ Step 4: Add Python Scripts
     * If the console has an “IK failed” warning, try moving the Target closer to the robot. 
     * If moving the Target when the simulation is running does not move the arm, and there is no "IK failed" warning, double check all paths and file names. 
 
-## Unreal Setup
+## Unreal Engine 5 Setup
 
 Next, we are going to create and join a Live Session to view our Isaac Sim scene in the Unreal Engine from a client computer. On a second computer, make sure you have Unreal Engine 5.3 and the Omniverse Unreal 5.3 Connector installed. 
 
 As with the host computer, create a folder on the C drive named "Omniverse_Files". 
+
+**Note**: To install the Unreal Engine 5.3 version go to the Library tab in Unreal Engine 5 and press the + button beside the word Library to add past versions.
 
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder
