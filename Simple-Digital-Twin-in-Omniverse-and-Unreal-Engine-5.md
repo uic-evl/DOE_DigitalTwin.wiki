@@ -193,7 +193,7 @@ Now, we can begin to connect to the host.
 ## Arm Setup
 
 On the arm:
-1. Download `link_<name_of_arm>.py` from this repo
+1. Download `link_<name_of_arm>.py` from this repository in the `Omniverse_ER` folder.
    * The `mc` variable will hold the communicator for your hardware. Make sure it is being passed the correct port and baud, or the script will not work. 
    * Make sure the `joint_angles` list has the correct number of angles for your robot (equivalent to the number of motors). 
 2. `pip install zmq`
@@ -209,6 +209,8 @@ Now, you should be able to run `link_<name_of_arm>.py` on the arm, and start the
 ## Debugging Tips
 
 Arm: 
+
+To find more details and examples of the ER Python API, check out their [demo repository](https://github.com/elephantrobotics/pymycobot/tree/main).
 
 Port not free: 
 1. `sudo netstat -ltnp` to find the process on port 5560
