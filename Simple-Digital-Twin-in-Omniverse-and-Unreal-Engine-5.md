@@ -140,28 +140,29 @@ Step 4: Add Python Scripts
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20CII.png|alt=Identify End Effector]]
 
     3. On line 101, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
-       4. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
-    4. Setting the IK target.
+    4. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
+4. Setting the IK target.
        * The IK target will be the object that the arm follows. This can either be the end effector, or a disconnect object. For this guide, we will use a target cube. 
-       1. Create a cube with Create > Mesh > Cube. Drag the Cube up to :firefighter” to make it a child object. 
-       2. Scale and place the cube so that it is roughly in the size and position of the end effector. Rename this Cube “Target”.
+   1. Create a cube with "Create > Mesh > Cube". Drag the Cube up to "firefighter” to make it a child object. 
+   2. Scale and place the cube so that it is roughly in the size and position of the end effector. Rename this Cube "Target".
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20DIII.png|alt=Target Cube]]
 
-       * If you are using the end effector, open `vr_input.py` in a text editor and change the word "Target" on line 142 to the name of the end effector object. 
+   * If you are using the end effector, open `vr_input.py` in a text editor and change the word "Target" on line 142 to the name of the end effector object. 
 
+5. Save USD Scene in the localhost Nucleus file. Reload the USD file from the Content browser. 
+6. Press Play on the simulation, select Target, and translate it down the Z axis slightly to confirm that the IK is working. 
 
-7. Save USD Scene in the localhost Nucleus file. Reload the USD file from the Content browser. 
-8. Press Play on the simulation, select Target, and translate it down the Z axis slightly to confirm that the IK is working. 
-    21. If the console has an “IK failed” warning, try moving the Target closer to the robot. 
-    22. If moving the Target when the simulation is running does not move the arm, and there is no “IK failed” warning, double check all paths and file names. 
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%208.png|alt=IK Simulation]]
+
+    * If the console has an “IK failed” warning, try moving the Target closer to the robot. 
+    * If moving the Target when the simulation is running does not move the arm, and there is no "IK failed" warning, double check all paths and file names. 
 
 ## Unreal Setup
 
 Next, we are going to create and join a Live Session to view our Isaac Sim scene in the Unreal Engine from a client computer. On a second computer, make sure you have Unreal Engine 5.3 and the Omniverse Unreal 5.3 Connector installed. 
 
-As with the host computer, create a folder on the C drive named “Omniverse_Files”. 
-
+As with the host computer, create a folder on the C drive named "Omniverse_Files". 
 
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder
@@ -172,29 +173,30 @@ As with the host computer, create a folder on the C drive named “Omniverse_Fil
 
 Now, we can begin to connect to the host. 
 
-
-
-1. In the Omniverse Nucleus Navigator, click on “Connect to a Server”
+1. In the Omniverse Nucleus Navigator, click on "Connect to a Server"
 2. Enter the IP address of your host computer. Log in with the credentials of the client user you created earlier. 
 3. Launch Unreal Engine 5.3 and create a new Blank project.
 4. If you have the Omniverse Unreal Connector installed, you should see an Omniverse icon in the top left corner. 
-5. Click on the Omniverse Icon, then Add Server. Enter the IP address of the host server. 
-6. In the Content Browser or Content Drawer, you should see a folder called “Omniverse”. In this folder, navigate to where you saved the USD on the host. 
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/UE%204.png|alt=OV Connector in UE5]]
+
+5. Click on the Omniverse Icon, then "Add Server". Enter the IP address of the host machine. 
+6. In the Content Browser or Content Drawer, you should see a folder called "Omniverse". In this folder, navigate to where you saved the USD on the host. 
 7. On the host computer, start a Live Session in Isaac Sim from the icon on the top right. 
-8. On the client, join the Live Session by clicking the Omniverse icon > Live Session. 
+8. On the client, join the Live Session by clicking the "Omniverse icon > Live Session". 
 9. Now, if you start the simulation on the Host, the arms shown on both machines should move in sync.
 
 ## Arm Setup
 
-On the arm
-Download `link_<name_of_arm>.py` from this repo
-`pip install zmq`
-If this does not work, you may need to `sudo apt-get update && sudo apt-get upgrade`
+On the arm:
+1. Download `link_<name_of_arm>.py` from this repo
+2. `pip install zmq`
+   * If this does not work, you may need to `sudo apt-get update && sudo apt-get upgrade`
 
-In Host Isaac Sim
-Add `vr_ur.py` to the “firefighter” object.
-Update the IP Address on line 36 to the IP address of the arm you wish to connect to. 
-Save and reload the scene. 
+In Host Isaac Sim:
+1. Add `vr_ur.py` to the "firefighter" object. If you have not already. 
+2. Update the IP Address on line 36 to the IP address of the arm you wish to connect to. 
+3. Save and reload the scene. 
 
 Now, you should be able to run `link_<name_of_arm>.py` on the arm, and start the simulation on the host Isaac Sim to control the physical arm. 
 
@@ -202,24 +204,19 @@ Now, you should be able to run `link_<name_of_arm>.py` on the arm, and start the
 
 Arm: 
 
-sudo netstat -ltnp
-kill -9 [PID]
+Port not free: 
+1. `sudo netstat -ltnp` to find the process on port 5560
+2. `kill -9 <pid>`
 
 To find IP Address: 
-ifconfig
+`ifconfig`
 
-python link.py
-python mirror_bot.py
+Isaac Sim linking script: `python link.py`
 
-ls
-cd Desktop/
-ls
-cd py_scripts
-python link.py
-python mirror_bot.py
+It can be useful to test the arm with an ROS2 node
+* Must use ROS2 terminal, or source it in regular terminal with `source /opt/ros/galactic/setup.bash`
+In `colcon_ws/`, run `ros2 launch myarm_300 slider_control.launch.py`
 
-need to use ros2 terminal or source it
-ls
-cd colcon_ws/
-ros2 launch myarm_300 mycobot_follow.launch.py
-ros2 launch myarm_300 slider_control.launch.py
+You can mirror the arm in ROS with `ros2 launch myarm_300 mycobot_follow.launch.py`
+> [!CAUTION]
+> Running this node will cause some of the arm's motors to become inoperable, and you will need to fully reboot the system to regain functionality. 
