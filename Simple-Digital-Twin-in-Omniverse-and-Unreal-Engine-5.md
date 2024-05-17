@@ -120,7 +120,7 @@ Step 3: Create Robot Description File
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EVI.png|alt=Adding Spheres to Joints]]
 
-   7. Repeat this process for all of the joints in the "Select Link" field. If you are using the Articulation Inspector to identify joints, make sure you reset them all to 0 before you place a sphere. If your robot is not in the default position, but the joint positions all appear as 1, click "REFRESH" under “Update controllers” with a joint selected in the Stage panel. Be careful to not move the joints too much, or you may break the physics simulation. 
+   7. Repeat this process for all of the joints in the "Select Link" field. If you are using the Articulation Inspector to identify joints, make sure you reset them all to 0 before you place a sphere. If your robot is not in the default position, but the joint positions all appear as 1, click "REFRESH" under “Update controllers” with a joint selected in the Stage panel. **Be careful to not move the joints too much, or you may break the physics simulation. **
    8. You should end up with something like this:
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EV%20III.png|alt=Adding Spheres to Joints]]
