@@ -159,8 +159,8 @@ Step 4: Add Python Scripts
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%208.png|alt=IK Simulation]]
 
-    * If the console has an "IK failed" warning, try moving the Target closer to the robot. 
-    * If moving the Target when the simulation is running does not move the arm, and there is no "IK failed" warning, double check all paths and file names. 
+   * If the console has an "IK failed" warning, try moving the Target closer to the robot. 
+   * If moving the Target when the simulation is running does not move the arm, and there is no "IK failed" warning, double check all paths and file names. 
 
 ## Unreal Engine 5 Setup
 
