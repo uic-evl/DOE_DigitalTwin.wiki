@@ -112,32 +112,45 @@ Step 3: Create Robot Description File
    3. Set the joint back to 0 in the Articulation Inspector. 
    4. Back in the Lula Robot Description Editor, go to the Link Sphere Editor.
    5. Expand the "Add Sphere", "Scale Spheres in Link", and "Clear Spheres in Link" dropdown menus.
-   6. Add a sphere to “joint1”, using the Viewport gizmos and “Scale Spheres in Link” button to position. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (examples below).
+   6. Add a sphere to “joint1”, using the Viewport gizmos and “Scale Spheres in Link” button to position. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (example below).
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EVI.png|alt=Adding Spheres to Joints]]
-[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EV%20III.png|alt=Adding Spheres to Joints]]
 
    7. Repeat this process for all of the joints in the "Select Link" field. If you are using the Articulation Inspector to identify joints, make sure you reset them all to 0 before you place a sphere. If your robot is not in the default position, but the joint positions all appear as 1, click "REFRESH" under “Update controllers” with a joint selected in the Stage panel. Be careful to not move the joints too much, or you may break the physics simulation. 
    8. You should end up with something like this:
 
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EV%20III.png|alt=Adding Spheres to Joints]]
+
+   9. In the Lula Robot Description Editor, set the Output file under the “Export Robot Description File” to “C:\Omniverse_Files\robot_data\robot_description.yaml”
+      * Double check in the file explorer that the file saved. 
+   10. Stop the simulation
 
 
-    15. In the Lula Robot Description Editor, set the Output file under the “Export Robot Description File” to “C:\Omniverse_Files\robot_data\robot_description.yaml”
-        9. Double check in the file explorer that the file saved. 
-    16. Stop the simulation
-6. Add Python Scripts
-    17. Click on “firefighter” in the Stage view, and click “Add > Python Scripting” in the Properties panel. 
-    18. Add “vr_input.py” and “vr_ur.py”
-    19. Open vr_input.py in a text editor to update files paths
-        10. Set the PATH_BASE variable on line 40 to “C:\\Omniverse_Files”
-        11. Set the end effector joint name on line 85 to the name of the final joint on the robot. This will be the joint object in the scene view that doesn’t have a joint child object when expanded. Here, this is “joint6_flange”
-        12. On line 101, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
-        13. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
-    20. Setting the IK target.
-        14. The IK target will be the object that the arm follows. This can either be the end effector, or a disconnect object. For this guide, we will use a target cube. 
-        15. Create a cube with Create > Mesh > Cube. Drag the Cube up to :firefighter” to make it a child object. 
-        16. Scale and place the cube so that it is roughly in the size and position of the end effector. Rename this Cube “Target”.
-        17. If you are using the end effector, open `vr_input.py` in a text editor and change the word “Target” on line 142 to the name of the end effector object. 
+Step 4: Add Python Scripts
+
+1. Click on “firefighter” in the Stage view, and click “Add > Python Scripting” in the Properties panel. 
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20B.png|alt=Adding Python Scripts]]
+
+2. Add "vr_input.py" and "vr_ur.py"
+3. Open vr_input.py in a text editor to update files paths
+   1. Set the `PATH_BASE` variable on line 40 to `C:\\Omniverse_Files`
+   2. Set the end effector joint name on line 85 to the name of the final joint on the robot. This will be the joint object in the scene view that doesn’t have a joint child object when expanded. Here, this is `joint6_flange`
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20CII.png|alt=Identify End Effector]]
+
+    3. On line 101, update the yaml file path of `robot_description_path` to the name we saved from the Lula Robot Description Editor, `robot_description.yaml`
+       4. On line 102, update the URDF file of `urdf_path` to `C:\Omniverse_Files\mycobot_ros\mycobot_description\urdf<name_of_arm><name_of_arm>.urdf`. This should be the same URDF file you imported. 
+    4. Setting the IK target.
+       * The IK target will be the object that the arm follows. This can either be the end effector, or a disconnect object. For this guide, we will use a target cube. 
+       1. Create a cube with Create > Mesh > Cube. Drag the Cube up to :firefighter” to make it a child object. 
+       2. Scale and place the cube so that it is roughly in the size and position of the end effector. Rename this Cube “Target”.
+
+[[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%206%20DIII.png|alt=Target Cube]]
+
+       * If you are using the end effector, open `vr_input.py` in a text editor and change the word "Target" on line 142 to the name of the end effector object. 
+
+
 7. Save USD Scene in the localhost Nucleus file. Reload the USD file from the Content browser. 
 8. Press Play on the simulation, select Target, and translate it down the Z axis slightly to confirm that the IK is working. 
     21. If the console has an “IK failed” warning, try moving the Target closer to the robot. 
