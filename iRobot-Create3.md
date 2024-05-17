@@ -1,4 +1,4 @@
-### iRobot Create3
+## Basic Usage
 
 [Sample nodes](https://github.com/iRobotEducation/create3_examples/tree/humble) and [Simulator](https://github.com/iRobotEducation/create3_sim/tree/humble) for the Create3.
 
@@ -19,3 +19,9 @@ The iRobot Create3 is an educational robot that can be controlled using either t
 ### Network Notes
 
 Currently, the only reliable way to connect ROS2 and the iRobot Create3 is using the wifi connection to the GL.inet mini-router. If the computer and the robot are both on the GL.inet network, and `ros2 topic list` does not print any topics containing the `/robot_1` or `/robot_2` prefix, you max need to restart the robot's ROS2 application, which can be done through the page at the IP addresses above. 
+
+## URDF 
+
+URDF Files for the Create3s can be found in the [Simulator](https://github.com/iRobotEducation/create3_sim/tree/) repository. However, to make these useful in either Unity or Isaac Sim, they require some editing. First, they must be converted from `urdf.xarco` to `urdf`. Next, they must be edited to remove package dependent file paths. 
+
+For convenience, you can download the converted files from our repository. You may need to edit lines 12, 35, and 40 of `Create3_URDF/create3.urdf` to include the full, absolute path to wherever you have saved the `Create3_URDF` folder. 
