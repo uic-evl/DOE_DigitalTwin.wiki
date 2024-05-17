@@ -67,7 +67,7 @@ We now have a remotely accessible Omniverse Nucleus with two users, one for the 
 
 Isaac Sim is a robotics simulator within the Omniverse ecosystem. In Isaac Sim we will create a USD stage to hold our robot, and this USD file will communicate with the robot and connect to Unreal. 
 
-Before we can set up our stage in Issac Sim, we need to download some files. To make the remote access simpler, we are going to save all the necessary files locally on _each_ machine. **Create a folder on the C drive named "Omniverse_Files". **
+Before we can set up our stage in Issac Sim, we need to download some files. To make the remote access simpler, we are going to save all the necessary files locally on _each_ machine. **Create a folder on the C drive named "Omniverse_Files".**
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder.
 2. Download `vr_input.py` and `vr_ur.py` from [our repository](https://github.com/uic-evl/digital-twin/tree/main/Omniverse_ER/demo_files) and add to the `Omniverse_Files` folder. 
@@ -159,7 +159,7 @@ Step 4: Add Python Scripts
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%208.png|alt=IK Simulation]]
 
-    * If the console has an “IK failed” warning, try moving the Target closer to the robot. 
+    * If the console has an "IK failed" warning, try moving the Target closer to the robot. 
     * If moving the Target when the simulation is running does not move the arm, and there is no "IK failed" warning, double check all paths and file names. 
 
 ## Unreal Engine 5 Setup
