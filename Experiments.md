@@ -23,17 +23,17 @@ First, we need at least one machine of each OS that is capable of everything lis
 
 ## Phase 2: Communication
 
-Next, there are a handful of communication steps that must be satisfied for this system to work. 
+The importance of this phase is largely system dependent. Our experiments recorded here are geared towards the more restrictive case where we must use ROS2 networking middleware, and we are not able to run code directly on the robot. If ROS2 is not used, and/or the robot's OS can be accessed directly, the communication method can be developed to suit the Phase 3 implementation.
 
 |               |Windows 11            |Windows 10|Ubuntu|Mac   |
 |---------------|----------------------|----------|------|------|
 |Robot to machine|✅|✅|✅|      |
+|Robot to XR app|⚠️ Does not work with ROS2|✅|✅|      |
 |Robot to machine ROS2|❌|✅|✅|      |
 |Machine ROS2 to XR app|✅|✅|✅|      |
-|Robot to XR app|⚠️ Does not work with ROS2|✅|✅|      |
 
 ### Notes
-* Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works. 
+* Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works fine. 
 * We have only achieved connection to Create3s on our own wifi network, supplied by a minirouter. 
 * The Elephant Robotics arms can be controlled with a TCP connection to the base station. 
 
