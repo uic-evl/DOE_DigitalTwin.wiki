@@ -30,7 +30,7 @@ Next, there are a handful of communication steps that must be satisfied for this
 |Robot to machine|✅|✅|✅|      |
 |Robot to machine ROS2|❌|✅|✅|      |
 |Machine ROS2 to XR app|✅|✅|✅|      |
-|Robot to XR app|❌|✅|✅|      |
+|Robot to XR app|⚠️ Does not work with ROS2|✅|✅|      |
 
 ### Notes
 * Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works. 
