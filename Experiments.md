@@ -2,9 +2,8 @@
 
 As we investigate the creation of a VR digital twin, we are testing many different methods. Here, we keep track of what is possible across OS platforms (Windows, Linux, Mac) and XR platforms (Unity, Unreal, Omniverse/Isaac Sim).
 
- 
-
-**A blank field indicates an untested case.**
+> [!NOTE]  
+> A blank field indicates an untested case.
 
 ## Phase 1: Machine Set-Up
 
