@@ -210,6 +210,10 @@ Now, you should be able to run `link_<name_of_arm>.py` on the arm, and start the
 
 ## Debugging Tips
 
+Isaac Sim:
+
+If you open an existing USD from an Omniverse Nucleus, Issac Sim may not be able to recognize the USD for the arm. In this case, the "firefighter" object in the Stage view will have its name written in red. To solve this, click on "firefighter" in the Stage view and go to "Properties > References > Asset Path". Use the folder icon to the right to find the USD file for the arm on your local drive. 
+
 Arm: 
 
 To find more details and examples of the ER Python API, check out their [demo repository](https://github.com/elephantrobotics/pymycobot/tree/main).
