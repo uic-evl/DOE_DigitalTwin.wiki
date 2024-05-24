@@ -154,7 +154,7 @@ Step 4: Add Python Scripts
 
    * If you are using the end effector, open `vr_input.py` in a text editor and change the word "Target" on line 142 to the name of the end effector object. 
 
-5. Save USD Scene in the localhost Nucleus file. Reload the USD file from the Content browser. 
+5. Save USD Scene in the localhost Nucleus file. Then, reload the USD file from the Content browser. 
 6. Press Play on the simulation, select Target, and translate it down the Z axis slightly to confirm that the IK is working. 
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%208.png|alt=IK Simulation]]
@@ -168,7 +168,7 @@ Next, we are going to create and join a Live Session to view our Isaac Sim scene
 
 As with the host computer, create a folder on the C drive named "Omniverse_Files". 
 
-**Note**: To install the Unreal Engine 5.3 version go to the Library tab in Unreal Engine 5 and press the + button beside the word Library to add past versions.
+**Note**: To install the Unreal Engine 5.3 version go to the Library tab in Unreal Engine 5 and press the + button beside the word Library to add past versions. Then 5.3 version should pop up and press download.
 
 
 1. Download the [Elephant Robotics ROS repository](https://github.com/elephantrobotics/mycobot_ros) to the `C:\Omniverse_Files` folder
