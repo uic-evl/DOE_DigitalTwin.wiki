@@ -18,7 +18,10 @@ Ideally, this is a modular process to add any end effector to a robot in Omni. `
 
 ### 2. From the EE USD File Create: URDF and .yaml Files
 
-- How-to Info can be found [here](#).
+1. How-to Info for creating a robot description (.ymal) file can be found [In steps 3 under Isaac Sim](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5).
+
+2. To get the URDF file Windows -> Click extensions (should show a white check) then search "Usd to urdf exporter" enable it.
+3. On the top left the exporter should appear. click it and add the path of the USD you are working in and desired location for the urdf file. then click export.
 
 ### 3. Import EE USD into Desired USD File and Format
 
