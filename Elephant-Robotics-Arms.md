@@ -18,3 +18,8 @@ export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/nu
 4. `sudo apt update && sudo apt upgrade`
 5. In powershell, `wsl --shutdown`
 6. Launch the Windows xserver and check Acess Displays
+
+Note about RViz: You will need to edit the typical Xserver env variables for Xforwarding. Run the following commands
+```
+export LIBGL_ALWAYS_INDIRECT=
+export LIBGL_ALWAYS_SOFTWARE=1
