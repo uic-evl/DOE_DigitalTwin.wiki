@@ -115,8 +115,11 @@ Step 3: Create Robot Description File
    2. In the Stage panel, expand "joint1". Notice that the name of the joint for this object is "joint2_to_joint1". In the Articulation Inspector, you can use the sliders to move "joint2_to_joint1" so that you can identify where it is. 
    3. Set the joint back to 0 in the Articulation Inspector. 
    4. Back in the Lula Robot Description Editor, go to the Link Sphere Editor.
-   5. Expand the "Add Sphere", "Scale Spheres in Link", and "Clear Spheres in Link" dropdown menus.
-   6. Add a sphere to “joint1”, using the Viewport gizmos and “Scale Spheres in Link” button to position. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (example below).
+   5. Expand the "Add Sphere", "Scale Spheres in Link", and "Clear Spheres in Link" drop-down menus.
+   6. Under "Selection Panel" start with the base most joint. For arms this will either be /joint1 or /base. For quadruped or car like robots, it should be something along the lines of /main_body. A sphere at /Base is shown with the MyArm 300 pi robot.
+   7. Click "Add Sphere" to your robot's respective “joint1”. This will add a sphere as seen in the figure below. 
+![](https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/collision%20sphere%20myArm.png)
+   8. The goal is to use fit these the sphere inside of the joint1 visual. the specific visual can be highlighted by selecting the joint1 xform in the stage hierarchy viewer. In a similar location, the collision_sphere object should now be there. Use that object to translate the location of the sphere as necessary. Finally use the "Scale Spheres" button under the “Scale Spheres in Link” tab to fit the sphere inside the "joint1" visual. The “Scaling Factor” of the “Scale Spheres in Link” can be set to “0.9” to incrementally shrink, or “1.1” to incrementally grow. The sphere should be as close to the rotation point of the link, and as close to the geometry size as possible (example below).
 
 [[https://github.com/uic-evl/digital-twin/blob/main/wiki_images/ovis_ue/IS%205%20EVI.png|alt=Adding Spheres to Joints]]
 
