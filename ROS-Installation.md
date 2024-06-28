@@ -17,4 +17,4 @@ Once you have ROS2, I recommend following their turtlesim tutorial, as it gives 
 
 Tips on how to running ROS 2 in Win11:  
                                                                                                                 
-     - To run ROS 2 in Win11 open a command terminal as an administrator and type "wsl" and this will start the virtual machine.
+    1. To run ROS 2 in Win11 open a command terminal as an administrator and type "wsl" and this will start the virtual machine.
