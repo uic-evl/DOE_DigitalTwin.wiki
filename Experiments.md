@@ -82,7 +82,6 @@ As we handle increasingly sophisticated robots, this step will include familiari
 
 Once we are able to create a reasonable sophisticated digital twin of a given robot, we can begin to develop XR applications for human-robot interaction. 
 
-
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
 |Unity          |✅[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_Phase4/VR)                     |          |      |      |
