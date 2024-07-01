@@ -14,17 +14,22 @@ First, we need at least one machine of each OS that is capable of everything lis
 |Run Unity      |✅|✅|✅|      |
 |Run Unreal     |✅|✅|✅|
 |Run Omniverse  |✅|✅||      |
-|Supports VR/AR |✅|✅|⚠️ [ALVR](https://github.com/alvr-org/ALVR)   |      |
+|Supports VR/AR |✅|✅|⚠️ [ALVR](https://github.com/alvr-org/ALVR)|      |
 |Connect to Wifi|✅|✅|✅|      |
-|Run ROS/ROS2   | | | | |
+|Run ROS/ROS2   |⚠️ Can only run ROS in WSL|✅|✅| |
 
 ### Ongoing in this Phase
-* Is XR development supported on Linux? 
+* XR on Linux:
   * While it is possible through applications like ALVR, the performance is poor, and it is unclear what we can do to improve.  
+* Acquire and test on Mac workstation
 
-## Phase 2: Communication
+## Phase 2: Communication and Networking
 
-The importance of this phase is largely system dependent. Our experiments recorded here are geared towards the more restrictive case where we must use ROS2 networking middleware, and we are not able to run code directly on the robot. If ROS2 is not used, and/or the robot's OS can be accessed directly, the communication method can be developed to suit the Phase 3 implementation.
+At a high level, our Digital Twin system will have a hardware component, simulation component, and user interface component. In this phase, we examine different ways of handling the network of these components, and the methods they use to communicate. We are interested in two overall methods: ROS2 networking middleware, or a custom networking implementation.  
+
+### ROS2 Network Middleware 
+
+ROS2 supports two network middleware: Cyclone DDS and Fast DDS. Each of these implementations have a variety of configurable parameters, such as disabling multicast to force unicast communication. 
 
 |               |Windows 11            |Windows 10|Ubuntu|Mac   |
 |---------------|----------------------|----------|------|------|
@@ -33,10 +38,13 @@ The importance of this phase is largely system dependent. Our experiments record
 |Robot to machine ROS2|❌|✅|✅|      |
 |Machine ROS2 to XR app|✅|✅|✅|      |
 
+### Custom Networking
+
+For our custom networking, we are testing two methods: [ZeroMQ](https://zeromq.org/) and [RabbitMQ](https://www.rabbitmq.com/) 
+
 ### Notes
 * Running ROS2 in Windows 11 requires WSL. ROS2 in WSL is unable to communicate with external hardware (aka, the robots). Simulation works fine. 
-* We have only achieved connection to Create3s on our own wifi network, supplied by a minirouter. 
-* The Elephant Robotics arms can be controlled with a TCP connection to the base station. 
+* We have only achieved connection to Create3s on our own wifi network, supplied by a minirouter.  
 
 ### Ongoing in this Phase
 * How does ROS2 networking work on Mac?
