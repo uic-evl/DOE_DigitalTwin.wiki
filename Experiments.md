@@ -77,7 +77,7 @@ Once we are able to create a reasonable sophisticated digital twin of a given ro
 
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |                     |          |      |      |
+|Unity          |[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_VR/VR)                     |          |      |      |
 |Unreal         |                     |          |      |      |
 |Omniverse      |                     |          |      |      |
 
