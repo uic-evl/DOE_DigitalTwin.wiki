@@ -59,13 +59,13 @@ As we handle increasingly sophisticated robots, this step will include familiari
 ### 3A: Mirroring (Bot -> XR App)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |[Unity Arm with ZMQ or ROS](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_to_Arm/DigitalTwin_Unity)                     |✅[Create 3Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
+|Unity          |✅[Unity Phase3](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_Phase3/DigitalTwin_Unity)|✅[Create 3Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
 |Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
 |Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)|          |      |      |
 ### 3B: Control (XR App -> Bot)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |[Unity Arm with ZMQ](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_to_Arm/DigitalTwin_Unity)                     |          |      |      |
+|Unity          |✅[Unity Phase3](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_Phase3/DigitalTwin_Unity)                     |          |      |      |
 |Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
 |Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                    |          |      |      |
 
@@ -85,7 +85,7 @@ Once we are able to create a reasonable sophisticated digital twin of a given ro
 
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |✅[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_VR/VR)                     |          |      |      |
+|Unity          |✅[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_Phase4/VR)                     |          |      |      |
 |Unreal         |                     |          |      |      |
 |Omniverse      |                     |          |      |      |
 
