@@ -18,6 +18,4 @@ Track our progress on the [Experiments](https://github.com/uic-evl/digital-twin/
 
 ## In-Progress
 * [End Effector Pipeline](https://github.com/uic-evl/digital-twin/wiki/End-Effector-Pipeline)
-*
-*
-
+* [Luxonis Camera Gazebo Addition to Roomba](https://github.com/uic-evl/digital-twin/wiki/Luxonis-Camera-Gazebo-Addition-to-Roomba)
