@@ -2,6 +2,8 @@
 
 Here, you will find more detailed documentation about specific efforts done and projects. 
 
+Track our progress on the [Experiments](https://github.com/uic-evl/digital-twin/wiki/Experiments) page. 
+
 ## In-Depth Guides
 * [Connecting Unity to ROS2 on Ubuntu and Windows 10](https://github.com/uic-evl/digital-twin/wiki/Connecting-Unity-to-ROS2-on-Ubuntu-and-Windows-10)
      * Detailed instructions on how to set up a basic connection between ROS2 and a Unity Application. 
@@ -12,3 +14,10 @@ Here, you will find more detailed documentation about specific efforts done and 
 * [Elephant Robotics Arms](https://github.com/uic-evl/digital-twin/wiki/Elephant-Robotics-Arms)
 * [iRobot Create3](https://github.com/uic-evl/digital-twin/wiki/iRobot-Create3)
 * [ROS Installation](https://github.com/uic-evl/digital-twin/wiki/ROS-Installation)
+* [Raspberry Pi](https://github.com/uic-evl/digital-twin/wiki/Raspberry-Pi)
+
+## In-Progress
+* [End Effector Pipeline](https://github.com/uic-evl/digital-twin/wiki/End-Effector-Pipeline)
+*
+*
+
