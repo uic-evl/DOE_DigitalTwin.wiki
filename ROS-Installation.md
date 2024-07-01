@@ -15,5 +15,7 @@ Steps to install on Ubuntu (including WSL):
 
 Once you have ROS2, I recommend following their turtlesim tutorial, as it gives a good overview of ROS2 terms that will be relevant to this project. TLDR: ROS2 is a system where a bunch of distributed scripts called **nodes** share data by publishing/subscribing to **topics**. These scripts can be written in C++ or Python.
 
+
+
 Tips on how to running ROS 2 in Win11:  
 * To run ROS 2 in Win11 open a command terminal as an administrator and type "wsl" and this will start the virtual machine.
