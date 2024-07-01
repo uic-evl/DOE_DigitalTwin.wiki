@@ -1,6 +1,6 @@
 # Digital Twin Experiments
 
-As we investigate the creation of a VR digital twin, we are testing many different methods. Here, we keep track of what is possible across OS platforms (Windows, Linux, Mac) and XR platforms (Unity, Unreal, Omniverse/Isaac Sim).
+As we investigate the creation of a VR digital twin, we are testing many different methods. Here, we keep track of what is possible across OS platforms (Windows, Linux, Mac) and XR platforms (Unity, Unreal, Omniverse/Isaac Sim). 
 
 > [!NOTE]  
 > A blank field indicates an untested case.
@@ -16,6 +16,7 @@ First, we need at least one machine of each OS that is capable of everything lis
 |Run Omniverse  |✅|✅||      |
 |Supports VR/AR |✅|✅|⚠️ [ALVR](https://github.com/alvr-org/ALVR)   |      |
 |Connect to Wifi|✅|✅|✅|      |
+|Run ROS/ROS2   | | | | |
 
 ### Ongoing in this Phase
 * Is XR development supported on Linux? 
@@ -50,24 +51,23 @@ As we handle increasingly sophisticated robots, this step will include familiari
 ### 3A: Mirroring (Bot -> XR App)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |                     |✅[Create 3Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
+|Unity          |[Unity Arm with ZMQ or ROS](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_to_Arm/DigitalTwin_Unity)                     |✅[Create 3Sample Scene](https://github.com/uic-evl/digital-twin/tree/main/Unity_Sample_Win10/DigitalTwin)|      |      |
 |Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
 |Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)|          |      |      |
 ### 3B: Control (XR App -> Bot)
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |                     |          |      |      |
+|Unity          |[Unity Arm with ZMQ](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_to_Arm/DigitalTwin_Unity)                     |          |      |      |
 |Unreal         |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                     |          |      |      |
 |Omniverse      |✅[ER Arm Guide](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5)                    |          |      |      |
 
 ### Notes
-* The Unity connection has only been tested with the Create3s
 * The Omniverse bidirectional method has only been tested with the ER arms. 
+* The Unity application for Windows 11 has a functional ROS2 connection, but due to limitations with running ROS on Windows 11, can only mirror and control a simulated robot. 
 
 ### Ongoing in this Phase
 * Improvements to the Unreal VT UI for the Omniverse/Isaac Sim powered digital twin example.
 * Twinning Create3s in Isaac Sim
-* In-depth exploration of Unity's capabilities. 
 
 
 ## 4: VAM-HRI
@@ -77,7 +77,7 @@ Once we are able to create a reasonable sophisticated digital twin of a given ro
 
 |               |Windows 11           |Windows 10|Ubuntu|Mac   |
 |---------------|---------------------|----------|------|------|
-|Unity          |[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_VR/VR)                     |          |      |      |
+|Unity          |✅[Unity VR with ZMQ networking](https://github.com/uic-evl/digital-twin/tree/main/Unity/Unity_ZMQ_VR/VR)                     |          |      |      |
 |Unreal         |                     |          |      |      |
 |Omniverse      |                     |          |      |      |
 
