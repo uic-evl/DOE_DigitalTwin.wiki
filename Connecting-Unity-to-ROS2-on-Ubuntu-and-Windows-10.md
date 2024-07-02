@@ -13,7 +13,7 @@ To connect ROS2 to Unity, you will need to do some setup both in Unity and for R
 
     `git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git`
 
-4. **Build the package** by running `colcon build` in the `unity_connector_ws` folder.
+4. **Build the package** by running `colcon build` in the `unity_connector_ws` folder (you must be out of the src).
 5. **Source the installation** with `source install/setup.bash`(Linux) or `call install/setup.bash`(Windows)
 
 
