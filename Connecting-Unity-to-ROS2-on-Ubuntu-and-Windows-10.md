@@ -39,8 +39,7 @@ If you expect to connect to the Create3 hardware, you will likely run into a ROS
 
 5. Enter `https://github.com/Unity-Technologies/ROS-TCP-Connector.git?path=/com.unity.robotics.ros-tcp-connector`
 6. Click `Add`
-    * If upon clicking 'Add' and nothing happens in response (no notification that it is being installed), choose `Add package from git disk...`
-
+    * If upon clicking 'Add' and nothing happens in response (no notification that it is being installed), go to the `https://github.com/Unity-Technologies/ROS-TCP-Connector` download the whole repo, unzip, and store it where you can find it.  Next in Unity click add from disk and navigate to 
 You should now have the Unity Package installed under `Packages - Other`, and you should see a `Robotics` tab at the top of the editor. 
 
    ![Screenshot 2024-03-13 145055](https://github.com/uic-evl/digital-twin/assets/93362699/d4dd5f17-bcd0-4726-8b0b-54c272061342)
