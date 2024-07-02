@@ -16,12 +16,12 @@ To connect ROS2 to Unity, you will need to do some setup both in Unity and for R
 4. **Build the package** by running `colcon build` in the `unity_connector_ws` folder (you must be out of the src folder).
 5. **Source the installation** with `source install/setup.bash`(Linux) or `call install/setup.bash`(Windows)
 
-Note: If you are running wsl on Windows use Linux commands.
+Note: If you are running wsl on Windows use source install/setup.bash.
 
 
 Once you have the package installed, run the TCP endpoint with:
 `ros2 run ros_tcp_endpoint default_server_endpoint --ros-args -p ROS_IP:=<your IP address>`
-* `ROS_IP` should be set to the IP of your machine. You can find this with `ifconfig`(Linux) or `ipconfig`(Windows). Or, if you are using WSL, `wsl hostname -I` in a Powershell Terminal to find the IP ADDRESS of YOUR MACHINE.
+* `ROS_IP` should be set to the IP of your machine. You can find this with `ifconfig`(Linux) or `ipconfig`(Windows). Or, if you are using WSL and this is also if you are using WSL on Windows, `wsl hostname -I` in a Powershell Terminal to find the IP ADDRESS of YOUR MACHINE.
 * Make sure you have run `source install/setup.bash` in the workspace folder (in this case, `unity_connector_ws`).
 * If you are using Windows 10, `call install\setup.bat` instead
 
