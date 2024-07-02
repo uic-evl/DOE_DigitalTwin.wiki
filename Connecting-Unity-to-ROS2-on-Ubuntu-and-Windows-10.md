@@ -8,7 +8,7 @@ To connect ROS2 to Unity, you will need to do some setup both in Unity and for R
 * In ROS, a workspace is just a directory that holds all of the different packages for your project. You can create this with `mkdir unity_connector_ws`.
 3. **Add the [ROS TCP Endpoint package](https://github.com/Unity-Technologies/ROS-TCP-Endpoint/tree/main-ros2) to your workspace.**
   * In `unity_connector_ws`, create a `src` folder.
-  * Clone the ROS TCP Endpoint repository to the src folder. **Make sure you clone the `main-ros2` branch by running 
+  * Clone the ROS TCP Endpoint repository **to the src folder**. **Make sure you clone the `main-ros2` branch by running 
     the following command:**
 
     `git clone -b main-ros2 https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git`
