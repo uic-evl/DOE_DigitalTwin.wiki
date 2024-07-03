@@ -95,6 +95,7 @@ Step 1: Add Objects to Scene
 4. If there is not already a light on the stage, add one from Create > Light > Dome Light. 
 
 Step 2: Arm Articulation Root Setup
+This step is ONLY for Isaac Sim versions older than 4.0.
 1. Expand the "firefighter" robot arm object, and click on "joint1"
 2. Find the "Articulation Root" under "Physics" in the "Properties" panel, and remove it. 
 3. Click on "firefighter", and click "Add" under the "Properties" panel, and "Add > Physics > Articulation Root". 
