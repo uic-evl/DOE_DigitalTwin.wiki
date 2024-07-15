@@ -13,7 +13,7 @@ First, we need at least one machine of each OS that is capable of everything lis
 |---------------|-----------|----------|------|------|
 |Run Unity      |✅|✅|✅|      |
 |Run Unreal     |✅|✅|✅|
-|Run Omniverse  |✅|✅||      |
+|Run Omniverse  |✅|✅||✅|
 |Supports VR/AR |✅|✅|⚠️ [ALVR](https://github.com/alvr-org/ALVR)|      |
 |Connect to Wifi|✅|✅|✅|      |
 |Run ROS/ROS2   |⚠️ Can only run ROS in WSL|✅|✅| |
