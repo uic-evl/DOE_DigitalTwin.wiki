@@ -15,6 +15,7 @@ Track our progress on the [Experiments](https://github.com/uic-evl/digital-twin/
 * [iRobot Create3](https://github.com/uic-evl/digital-twin/wiki/iRobot-Create3)
 * [ROS Installation](https://github.com/uic-evl/digital-twin/wiki/ROS-Installation)
 * [Raspberry Pi](https://github.com/uic-evl/digital-twin/wiki/Raspberry-Pi)
+* [Vicon SDK in Isaac Sim](https://github.com/uic-evl/digital-twin/wiki/Getting-Vicon's-Python-Module-into-Omniverse-(Windows))
 
 ## Project Specific References
 * [Unity Projects](https://github.com/uic-evl/digital-twin/tree/main/Unity)
