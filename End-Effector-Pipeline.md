@@ -21,7 +21,7 @@ a. Saving as flatten makes the .usd file heavier but more reliable than working 
 
 ## Testing the End effector simulation import
 
-	There are a few steps to ensuring a good simulation of the End effector. The test will determine the functionality of the end effector simulation. Ideally, only the first test would be needed as its effectiveness should cascade. However, even simulations aren't ideal.
+There are a few steps to ensuring a good simulation of the End effector. The test will determine the functionality of the end effector simulation. Ideally, only the first test would be needed as its effectiveness should cascade. However, even simulations aren't ideal.
 
 1. In IsaacSim, in the to ribbon Isaac Utils -> Articulation inspector
 2. Check that there are names that the robot join names are there
@@ -32,9 +32,9 @@ a. Saving as flatten makes the .usd file heavier but more reliable than working 
 ## Connecting simulation to Vicon and Physical Arm 
 
 1. Connecting to arm:
-    a. ensure the arm is using the ip address of the computer hosting OVIS
-b. ensure that they have the same arbitrary port
-c. ensure that both devices are connected to the same wifi
+    i. ensure the arm is using the ip address of the computer hosting OVIS
+    ii. ensure that they have the same arbitrary port
+    iii. ensure that both devices are connected to the same wifi
 
 2. Connecting to Vicon:
 a. follow set up described on <link to Vicon wiki page >
