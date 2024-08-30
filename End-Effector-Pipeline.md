@@ -32,9 +32,9 @@ There are a few steps to ensuring a good simulation of the End effector. The tes
 ## Connecting simulation to Vicon and Physical Arm 
 
 1. Connecting to arm:
-    i. ensure the arm is using the ip address of the computer hosting OVIS
-    ii. ensure that they have the same arbitrary port
-    iii. ensure that both devices are connected to the same wifi
+    1. ensure the arm is using the ip address of the computer hosting OVIS
+    2. ensure that they have the same arbitrary port
+    3. ensure that both devices are connected to the same wifi
 
 2. Connecting to Vicon:
 a. follow set up described on <link to Vicon wiki page >
