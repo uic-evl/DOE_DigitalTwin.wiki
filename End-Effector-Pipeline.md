@@ -1,55 +1,165 @@
-# Adding an End Effector (in progress)
+# End Effector rewrite:
 
-Ideally, this is a modular process to add any end effector to a robot in Omni. `vr_input` should work the same at the end of end effector setup.
+## Understanding the end effector
 
-## Steps
+The steps below detail adding an end effector and ensuring operability. There is a demo file in <link to EE myarm300pi file >. All that should be needed to be done is download Omniverse Files then run it in a nucleus and update paths in the python scripts as well as references to the scripts in the on nucleus. 
 
-### 1. Find URDF with Desired End Effector (EE) and/or Isolate EE
+PS please send video of this working and someone attempting to grab a test object 
+## Importing an Endeffector into omniverse
 
-#### a. If the URDF File is an Entire Robot + URDF, Follow These Steps:
+1. Open the .usd that has your desired end effector and locate the reference .urdf in the properties panel on Isaac Sim editor.
+2. Open the .urdf in your desired editor using the locate or the pencil icon.
+    a. Make note of the mesh and visual file paths
+3. In the .urdf locate <link name=[name first part of end effector]>
+4. Copy the link code starting at the first part of the end effector all the way to the last 
+5. Paste in the .urdf of the desired robot.
+6. Note: The origin and roll pitch and yaw of each object within the link are relative to the location of their parent. It is not suggested to directly edit .urdf to change the orientation of the end effector. Instead find an already existing .urdf with the correct orientation and use code directly from that .urdf in the desired robot .urdf .
+7. In a new scene on the top ribbon click Isaac Utils->Workflows->URDF Importer
+8. You should now have a parent xform with the name of the robot and the desired end effector. Its xform may have an orange or blue arrow, these suck. So in files -> Save flattened as… .
+a. Saving as flatten makes the .usd file heavier but more reliable than working with references and payloads. 
 
-1. Import URDF
-2. File -> Save Flattened As...
-3. Close Omni and reopen the flattened file
 
-4. Create Parent Xform for the EE (probably optional)
-5. Ensure that Parent Xform is located at `<0,0,0>` and has a rotation of `(0,0,0)`
-6. Save as USD -> File -> Save Flattened As...
+## Testing the End effector simulation import
 
-### 2. From the EE USD File Create: URDF and .yaml Files
+	There are a few steps to ensuring a good simulation of the End effector. The test will determine the functionality of the end effector simulation. Ideally, only the first test would be needed as its effectiveness should cascade. However, even simulations aren't ideal.
 
-1. How-to Info for creating a robot description (.ymal) file can be found [In steps 3 under Isaac Sim](https://github.com/uic-evl/digital-twin/wiki/Simple-Digital-Twin-in-Omniverse-and-Unreal-Engine-5).
+1. In IsaacSim, in the to ribbon Isaac Utils -> Articulation inspector
 
-2. To get the URDF file Windows -> Click extensions (should show a white check) then search "Usd to urdf exporter" enable it.
-3. On the top left the exporter should appear. click it and add the path of the USD you are working in and desired location for the urdf file. then click export.
 
-### 3. Import EE USD into Desired USD File and Format
+2. Check that there are names that the robot join names are there
 
-1. Drag and drop in the scene
-2. Orientate and translate as needed
-3. File -> Save Flattened As...
 
-### 4. Connect the EE to the Robot Body
+3. In the JointCommandArray click and hold on an input and slide left to right. The arm should wiggle. 
+4. Repeat for each input to ensure that everything can move correctly in the simulation.
 
-- *(Details to be added)*
 
-### 5. Edit `vr_input` Script to Maintain Functionality
+## Connecting simulation to Vicon and Physical Arm 
 
-- *(Details to be added)*
+1. Connecting to arm:
+a. ensure the arm is using the ip address of the computer hosting OVIS
+b. ensure that they have the same arbitrary port
+c. ensure that both devices are connected to the same wifi
 
-### 6. Add Functionality to Script in GitHub Called: `end_effector_control`
+2. Connecting to Vicon:
+a. follow set up described on <link to Vicon wiki page >
+b. Ensure that scripts that use Vicon data use the IP address of the computer connected to the Vicon system
+c. ensure your import works(python):
+    import os
+    import ppath
+    import sys
+     sys.path.instert(0, Path(file to path name ))
 
-Currently only for MyArm300pi
+## Effectiveness testing
+The First thing that needs to be done is, an object needs to be created and set up to be Vicon detectable and it should have a corresponding object in the simulation. Briefly, I will explain how to create one and import it to OVIS.
 
-1. Connect end effector to myarm and any cords as needed
-2. Open MyBlocky and locate EE action block
+It is possible to compare the pose of the real arm with the Vicon trackers and compare that to the simulation pose. However, questions like:
+ How accurate does the simulation need to be?
 
-    - Example: there will be something that says something along the lines of "gripper pick any command", it doesn't really matter
+To test this, we need to ask a slightly different question: can the robot complete tasks properly? 
+Simply put a task could be as simple as moving an object from an arbitrary point A to point B.  
 
-3. Drag EE action block into the editor and add to the connection block
-4. Change the tab to see corresponding Python code
-5. Document the descriptions, functions, imports, and different modes of the block code in the table below for easy reference
-6. Repeat steps 2 - 5 as many times as you are willing for the EE you are using
+
+### Creating a simulated Vicon Test Object
+1. Measure real-world object dimensions
+2. Design it in your preferred 3D modeling software. If you have never used one, Onshape and Shapr3d (for Ipad kids with apple pencils) are recommended thanks to their low barrier to entry and their cloud capabilities.
+3. Export the object.
+a. It is easiest if you name the object before you export and have the same name and spelling across all devices. The naming convention is ET_<objectname>.
+b. The easiest process I have found was to export from Shapr3D as an .stl file. In Omniverse on the top ribbon, File -> Import , there should be an .stl file type that is available. This type has seen more success in my brief use than .obj
+C. There already is an .STL of a samsung charger block <include picture, if not picture it is a standard samsung charger that I found in vis lab> that can be used. The demo scene should already have one implemented.
+4. Import the object into OVIS and size as needed.
+a. There will probably be a need for some attribute editing (in the property tab of said object) to make Vicon systems and scripts work with the object.
+i. If the object has orient on it, right click to delete the Orient TransformOp.
+ii. Repeat for any other TransformOps besides Translate and Scale. 
+iii. At the top of the property tab, click Add -> TransformOp -> Rotate
+5.Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
+a. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
+b. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
+6. In the Vicon tracking software, check if the system is able to pick up your test object and all of the stickers.
+7. If the Software shows your object, then create an object following the directions in the pictures below (on phone). 
+a. Make sure the object name is the same as the object that you just created.
+b. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User Guide for whichever version of Vicon you are using. 
+8. Make note of the IP address of the computer that is hosting the Vicon tracker. The Vicon tracker will broadcast object positions.
+9. When you play the scene you should be able to move the real object and see the simulated object reflect those movements.
+
+### Effectiveness Test Setup
+
+1. Ensure Vicon test objects are created using directions above.
+2. Mark a starting location point A and an ending location point B.
+a. It most likely necessary to have point A and point B Vicon visible
+3. FOR OMNI ONLY ARCHITECTURE: Ensure the .usd file that you want to use is uploaded on to the nucleus. For Networking ease of uses make sure any scripts that utilize networking are the local hard drive of your computer.
+4. Open Isaac Sim and USD composer.
+5. In omniverse open the .usd in the nucleus and start the live sync session(include picture).
+6. Test that scene works
+a. Arm should go to target cube and cube should be green.
+b. The long rectangle should have blue and purple options that open and close the gripper.
+c. The test objects and real arm objects should move so long as your computer is on the same wifi. 
+d. If the physical arm is on wifi it should be reflecting the movement the simulated arm makes, but may have some weird jittery movements. 
+i. vr_ur.py should be stored locally on the computer and the .usd in the nucleus should use the locally stored script. This circumvents odd networking so long as zmq imports properly.
+7. In IsaacSim copy the join session link. Join the session with the drop live sync session down and copy the session link.
+8. In USD composer select RTX- Interactive in the top left corner.
+a. Repeat the same thing in Isaac sim.
+b. This may not be necessary at times if using Oculus 2 with updated quest link drivers and what not. Was Unsure what the requirements for proper VR usage were. Things were finicky during testing.
+9. In the USD composer in the top ribbon select Window -> Rendering->VR to open the panel to turn on the VR.
+10. Wake up the headset and enable the quest link and connect to the host computer.
+11. Start steamVR.
+12. Select start vr in USD composer.
+
+
+### Effectiveness Test
+
+1. Place the test object within reach of the arm
+2. Start VR
+3. Start screen record either on VR headset or host computer
+4. Start the digital twin (IsaacSim and USDComposer)
+5. Set up a real world video recorder, make note of orientation. Analysis works best if general directions like “Left” in the simulation are the same as “Left” in the real world.
+6. Grab the object from marked location A.
+7. Move the object to marked location B.
+8. Release the object.
+9. Grab object from location B and move it to location A.
+10. Save the output files 
+
+
+
+## Troubleshooting
+
+1. Pyzmq not compiled in backend See this issue:(include image, note that this was finicky on curiosity, include the github solution and note that their solution was not helpful )
+a. Lines in existing scripts (sys.path.instert)
+b. Ensure that its installed on path to python should look like path in insert
+c. Try to cycle through zmq installations 
+i. Pip show zmq
+ii. Pip show pyzmq
+iii. Pip install –upgrade pyzmq [note that it is two -]
+iv. Pip uninstall zmq
+v. Pip install zmq
+d. Ensure that these are done before upgrading past zmq 26.0.3
+e. Path too long? https://www.youtube.com/watch?v=obJmcid_erI
+f. Restart the computer
+g. Shut down the computer 
+h. If all else fails: cry, report the issue to the pyzmq github, then go home and try tomorrow.
+2. Moving wrong things in VR 
+a. Add attribute called(has to be named exactly this, case sensitive) xr:disable_grab and make it a bool and varying. 
+b. Add this to the world and to objects you want to move
+c. Make sure it is checked on parent xform
+d. Make sure it is unchecked on objects you want to interact with
+3. Create the object at 0,0,0 in Vicon for smaller objects
+4. Save the file with the same name and as a flatten to get rid of references
+a. Blue arrow on xform means payload
+b. I means instanceable 
+c. Orange arrow on xform means reference
+d. Both arrows suck, save as flatten
+e. Source: https://forums.developer.nvidia.com/t/list-of-icons/202180/6 
+5. Act of god or otherwise unmanageable issue
+a. cry
+b. Restart
+6. VR not connecting
+a. Restart headset
+b. Connect to wifi
+c. Enable quest link
+d. Restart steamvr then connect to computer
+e. Start vr in USD composer
+
+
+
 
 ## EE py Commands for Ease of Use
 
