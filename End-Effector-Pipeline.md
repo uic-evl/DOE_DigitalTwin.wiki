@@ -62,11 +62,11 @@ Simply put a task could be as simple as moving an object from an arbitrary point
     1. It is easiest if you name the object before you export and have the same name and spelling across all devices. The naming convention is ET_<objectname>.
     2. The easiest process I have found was to export from Shapr3D as an .stl file. In Omniverse on the top ribbon, File -> Import, there should be an .stl file type that is available. This type has seen more success in my brief use than .obj
     3. There already is an .STL of a samsung charger block <include picture, if not picture it is a standard samsung charger that I found in vis lab> that can be used. The demo scene should already have one implemented.
-4. Import the object into OVIS and size as needed.
+4. Import the object into OVIS and size as needed.    
     1. There will probably be a need for some attribute editing (in the property tab of said object) to enable Vicon systems and scripts utilize the object. Follow these steps if you done 
-        1. If the object has orient on it, right click to delete the Orient TransformOp.
-        2. Repeat for any other TransformOps besides Translate and Scale. 
-        3. At the top of the property tab, click Add -> TransformOp -> Rotate
+           1. If the object has orient on it, right click to delete the Orient TransformOp.
+           2. Repeat for any other TransformOps besides Translate and Scale. 
+           3. At the top of the property tab, click Add -> TransformOp -> Rotate
 5. Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
         1. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
         2. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
