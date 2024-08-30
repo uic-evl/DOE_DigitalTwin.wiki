@@ -64,9 +64,9 @@ Simply put a task could be as simple as moving an object from an arbitrary point
     3. There already is an .STL of a samsung charger block <include picture, if not picture it is a standard samsung charger that I found in vis lab> that can be used. The demo scene should already have one implemented.
 4. Import the object into OVIS and size as needed.    
     1. There will probably be a need for some attribute editing (in the property tab of said object) to enable Vicon systems and scripts utilize the object. Follow these steps if you done 
-           1. If the object has orient on it, right click to delete the Orient TransformOp.
-           2. Repeat for any other TransformOps besides Translate and Scale. 
-           3. At the top of the property tab, click Add -> TransformOp -> Rotate
+            * If the object has orient on it, right click to delete the Orient TransformOp.
+            * Repeat for any other TransformOps besides Translate and Scale. 
+            * At the top of the property tab, click Add -> TransformOp -> Rotate
 5. Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
         1. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
         2. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
