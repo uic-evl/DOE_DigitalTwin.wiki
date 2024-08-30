@@ -49,7 +49,7 @@ There are a few steps to ensuring a good simulation of the End effector. The tes
 The First thing that needs to be done is, an object needs to be created and set up to be Vicon detectable and it should have a corresponding object in the simulation. Briefly, I will explain how to create one and import it to OVIS.
 
 It is possible to compare the pose of the real arm with the Vicon trackers and compare that to the simulation pose. However, questions like:
- 'How accurate does the simulation need to be?'
+ `How accurate does the simulation need to be?`
 
 To test this, we need to ask a slightly different question: can the robot complete tasks properly? 
 Simply put a task could be as simple as moving an object from an arbitrary point A to point B.  
