@@ -67,30 +67,43 @@ Simply put a task could be as simple as moving an object from an arbitrary point
        1. If the object has orient on it, right click to delete the Orient TransformOp.
        2. Repeat for any other TransformOps besides Translate and Scale. 
        3. At the top of the property tab, click Add -> TransformOp -> Rotate
+
+
 5. Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
         1. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
         2. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
+
+
 6. In the Vicon tracking software, check if the system is able to pick up your test object and all of the stickers.
+
+
 7. If the Software shows your object, then create an object following the directions in the pictures below (on phone). 
-        1. Make sure the object name is the same as the object that you just created.
-        2. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User Guide for whichever version of Vicon you are using. 
+    1. Make sure the object name is the same as the object that you just created.
+    2. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User Guide for whichever version of Vicon you are using.
+ 
 8. Make note of the IP address of the computer that is hosting the Vicon tracker. The Vicon tracker will broadcast object positions.
+
 9. When you play the scene you should be able to move the real object and see the simulated object reflect those movements.
 
 ### Effectiveness Test Setup
 
 1. Ensure Vicon test objects are created using directions above.
 2. Mark a starting location point A and an ending location point B.
+
         1. It most likely necessary to have point A and point B Vicon visible
 3. FOR OMNI ONLY ARCHITECTURE: Ensure the .usd file that you want to use is uploaded on to the nucleus. For Networking ease of uses make sure any scripts that utilize networking are the local hard drive of your computer.
+
 4. Open Isaac Sim and USD composer.
+
 5. In omniverse open the .usd in the nucleus and start the live sync session(include picture).
+
 6. Test that scene works
-        1. Arm should go to target cube and cube should be green.
-        2. The long rectangle should have blue and purple options that open and close the gripper.
-        3. The test objects and real arm objects should move so long as your computer is on the same wifi. 
-        4. If the physical arm is on wifi it should be reflecting the movement the simulated arm makes, but may have some weird jittery movements. 
-                   1. vr_ur.py should be stored locally on the computer and the .usd in the nucleus should use the locally stored script. This circumvents odd networking so long as zmq imports properly.
+    1. Arm should go to target cube and cube should be green.
+    2. The long rectangle should have blue and purple options that open and close the gripper.
+    3. The test objects and real arm objects should move so long as your computer is on the same wifi. 
+    4. If the physical arm is on wifi it should be reflecting the movement the simulated arm makes, but may have some weird jittery movements. 
+       1. vr_ur.py should be stored locally on the computer and the .usd in the nucleus should use the locally stored script. This circumvents odd networking so long as zmq imports properly.
+
 7. In IsaacSim copy the join session link. Join the session with the drop live sync session down and copy the session link.
 8. In USD composer select RTX- Interactive in the top left corner.
 a. Repeat the same thing in Isaac sim.
