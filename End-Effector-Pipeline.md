@@ -60,20 +60,20 @@ Simply put a task could be as simple as moving an object from an arbitrary point
 2. Design it in your preferred 3D modeling software. If you have never used one, Onshape and Shapr3d (for Ipad kids with apple pencils) are recommended thanks to their low barrier to entry and their cloud capabilities.
 3. Export the object.
     1. It is easiest if you name the object before you export and have the same name and spelling across all devices. The naming convention is ET_<objectname>.
-    2. The easiest process I have found was to export from Shapr3D as an .stl file. In Omniverse on the top ribbon, File -> Import , there should be an .stl file type that is available. This type has seen more success in my brief use than .obj
+    2. The easiest process I have found was to export from Shapr3D as an .stl file. In Omniverse on the top ribbon, File -> Import, there should be an .stl file type that is available. This type has seen more success in my brief use than .obj
     3. There already is an .STL of a samsung charger block <include picture, if not picture it is a standard samsung charger that I found in vis lab> that can be used. The demo scene should already have one implemented.
 4. Import the object into OVIS and size as needed.
-    1. There will probably be a need for some attribute editing (in the property tab of said object) to make Vicon systems and scripts work with the object.
+    1. There will probably be a need for some attribute editing (in the property tab of said object) to enable Vicon systems and scripts utilize the object. Follow these steps if you done 
         1. If the object has orient on it, right click to delete the Orient TransformOp.
         2. Repeat for any other TransformOps besides Translate and Scale. 
         3. At the top of the property tab, click Add -> TransformOp -> Rotate
-5.Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
-a. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
-b. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
+5. Next add reflective tracking markers to your object in whichever way you see fit just make sure that there is some non-uniformity so it's easier to discern when an object has been rotated. 
+        1. If you are using reflective stickers it may be necessary to cut them and combine cutouts to make a surface area that is easier for the Vicon system to track.
+        2. If you choose to cut out stickers, try to create cuts and combine the stickers like the pictures below:
 6. In the Vicon tracking software, check if the system is able to pick up your test object and all of the stickers.
 7. If the Software shows your object, then create an object following the directions in the pictures below (on phone). 
-a. Make sure the object name is the same as the object that you just created.
-b. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User Guide for whichever version of Vicon you are using. 
+        1. Make sure the object name is the same as the object that you just created.
+        2. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User Guide for whichever version of Vicon you are using. 
 8. Make note of the IP address of the computer that is hosting the Vicon tracker. The Vicon tracker will broadcast object positions.
 9. When you play the scene you should be able to move the real object and see the simulated object reflect those movements.
 
@@ -81,16 +81,16 @@ b. The screenshots are for Vicon Tracker 3.6 from the User guide. Use the User G
 
 1. Ensure Vicon test objects are created using directions above.
 2. Mark a starting location point A and an ending location point B.
-a. It most likely necessary to have point A and point B Vicon visible
+        1. It most likely necessary to have point A and point B Vicon visible
 3. FOR OMNI ONLY ARCHITECTURE: Ensure the .usd file that you want to use is uploaded on to the nucleus. For Networking ease of uses make sure any scripts that utilize networking are the local hard drive of your computer.
 4. Open Isaac Sim and USD composer.
 5. In omniverse open the .usd in the nucleus and start the live sync session(include picture).
 6. Test that scene works
-a. Arm should go to target cube and cube should be green.
-b. The long rectangle should have blue and purple options that open and close the gripper.
-c. The test objects and real arm objects should move so long as your computer is on the same wifi. 
-d. If the physical arm is on wifi it should be reflecting the movement the simulated arm makes, but may have some weird jittery movements. 
-i. vr_ur.py should be stored locally on the computer and the .usd in the nucleus should use the locally stored script. This circumvents odd networking so long as zmq imports properly.
+        1. Arm should go to target cube and cube should be green.
+        2. The long rectangle should have blue and purple options that open and close the gripper.
+        3. The test objects and real arm objects should move so long as your computer is on the same wifi. 
+        4. If the physical arm is on wifi it should be reflecting the movement the simulated arm makes, but may have some weird jittery movements. 
+                   1. vr_ur.py should be stored locally on the computer and the .usd in the nucleus should use the locally stored script. This circumvents odd networking so long as zmq imports properly.
 7. In IsaacSim copy the join session link. Join the session with the drop live sync session down and copy the session link.
 8. In USD composer select RTX- Interactive in the top left corner.
 a. Repeat the same thing in Isaac sim.
@@ -119,40 +119,40 @@ b. This may not be necessary at times if using Oculus 2 with updated quest link 
 ## Troubleshooting
 
 1. Pyzmq not compiled in backend See this issue:(include image, note that this was finicky on curiosity, include the github solution and note that their solution was not helpful )
-a. Lines in existing scripts (sys.path.instert)
-b. Ensure that its installed on path to python should look like path in insert
-c. Try to cycle through zmq installations 
-i. Pip show zmq
-ii. Pip show pyzmq
-iii. Pip install –upgrade pyzmq [note that it is two -]
-iv. Pip uninstall zmq
-v. Pip install zmq
-d. Ensure that these are done before upgrading past zmq 26.0.3
-e. Path too long? https://www.youtube.com/watch?v=obJmcid_erI
-f. Restart the computer
-g. Shut down the computer 
-h. If all else fails: cry, report the issue to the pyzmq github, then go home and try tomorrow.
+        1. Lines in existing scripts (sys.path.instert)
+        2. Ensure that its installed on path to python should look like path in insert
+        3. Try to cycle through zmq installations 
+                 1. Pip show zmq
+                 2. Pip show pyzmq
+                 3. Pip install –upgrade pyzmq [note that it is two -]
+                 4. Pip uninstall zmq
+                 5. Pip install zmq
+        4. Ensure that these are done before upgrading past zmq 26.0.3
+        5. Path too long? https://www.youtube.com/watch?v=obJmcid_erI
+        6. Restart the computer
+        7. Shut down the computer 
+        8. If all else fails: cry, report the issue to the pyzmq github, then go home and try tomorrow.
 2. Moving wrong things in VR 
-a. Add attribute called(has to be named exactly this, case sensitive) xr:disable_grab and make it a bool and varying. 
-b. Add this to the world and to objects you want to move
-c. Make sure it is checked on parent xform
-d. Make sure it is unchecked on objects you want to interact with
+        1. Add attribute called(has to be named exactly this, case sensitive) xr:disable_grab and make it a bool and varying. 
+        2. Add this to the world and to objects you want to move
+        3. Make sure it is checked on parent xform
+        4. Make sure it is unchecked on objects you want to interact with
 3. Create the object at 0,0,0 in Vicon for smaller objects
 4. Save the file with the same name and as a flatten to get rid of references
-a. Blue arrow on xform means payload
-b. I means instanceable 
-c. Orange arrow on xform means reference
-d. Both arrows suck, save as flatten
-e. Source: https://forums.developer.nvidia.com/t/list-of-icons/202180/6 
+        1. Blue arrow on xform means payload
+        2. I means instanceable 
+        3. Orange arrow on xform means reference
+        4. Both arrows suck, save as flatten
+        5. Source: https://forums.developer.nvidia.com/t/list-of-icons/202180/6 
 5. Act of god or otherwise unmanageable issue
-a. cry
-b. Restart
+        1. cry
+        2. Restart
 6. VR not connecting
-a. Restart headset
-b. Connect to wifi
-c. Enable quest link
-d. Restart steamvr then connect to computer
-e. Start vr in USD composer
+        1. Restart headset
+        2. Connect to wifi
+        3. Enable quest link
+        4. Restart steamvr then connect to computer
+        5. Start vr in USD composer
 
 
 
