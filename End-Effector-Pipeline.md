@@ -1,4 +1,4 @@
-# End Effector rewrite:
+# End Effector creation and implementation:
 
 ## Understanding the end effector
 
@@ -9,7 +9,7 @@ PS please send video of this working and someone attempting to grab a test objec
 
 1. Open the .usd that has your desired end effector and locate the reference .urdf in the properties panel on Isaac Sim editor.
 2. Open the .urdf in your desired editor using the locate or the pencil icon.
-    a. Make note of the mesh and visual file paths
+    1. Make note of the mesh and visual file paths
 3. In the .urdf locate <link name=[name first part of end effector]>
 4. Copy the link code starting at the first part of the end effector all the way to the last 
 5. Paste in the .urdf of the desired robot.
