@@ -89,8 +89,8 @@ Simply put a task could be as simple as moving an object from an arbitrary point
 
 1. Ensure Vicon test objects are created using directions above.
 2. Mark a starting location point A and an ending location point B.
+    1. It most likely necessary to have point A and point B Vicon visible
 
-        1. It most likely necessary to have point A and point B Vicon visible
 3. FOR OMNI ONLY ARCHITECTURE: Ensure the .usd file that you want to use is uploaded on to the nucleus. For Networking ease of uses make sure any scripts that utilize networking are the local hard drive of your computer.
 
 4. Open Isaac Sim and USD composer.
@@ -132,40 +132,40 @@ b. This may not be necessary at times if using Oculus 2 with updated quest link 
 ## Troubleshooting
 
 1. Pyzmq not compiled in backend See this issue:(include image, note that this was finicky on curiosity, include the github solution and note that their solution was not helpful )
-        1. Lines in existing scripts (sys.path.instert)
-        2. Ensure that its installed on path to python should look like path in insert
-        3. Try to cycle through zmq installations 
-                 1. Pip show zmq
-                 2. Pip show pyzmq
-                 3. Pip install –upgrade pyzmq [note that it is two -]
-                 4. Pip uninstall zmq
-                 5. Pip install zmq
-        4. Ensure that these are done before upgrading past zmq 26.0.3
-        5. Path too long? https://www.youtube.com/watch?v=obJmcid_erI
-        6. Restart the computer
-        7. Shut down the computer 
-        8. If all else fails: cry, report the issue to the pyzmq github, then go home and try tomorrow.
+    1. Lines in existing scripts (sys.path.instert)
+    2. Ensure that its installed on path to python should look like path in insert
+    3. Try to cycle through zmq installations 
+       1. Pip show zmq
+       2. Pip show pyzmq
+       3. Pip install –upgrade pyzmq [note that it is two -]
+       4. Pip uninstall zmq
+       5. Pip install zmq
+    4. Ensure that these are done before upgrading past zmq 26.0.3
+    5. Path too long? https://www.youtube.com/watch?v=obJmcid_erI
+    6. Restart the computer
+    7. Shut down the computer 
+    8. If all else fails: cry, report the issue to the pyzmq github, then go home and try tomorrow.
 2. Moving wrong things in VR 
-        1. Add attribute called(has to be named exactly this, case sensitive) xr:disable_grab and make it a bool and varying. 
-        2. Add this to the world and to objects you want to move
-        3. Make sure it is checked on parent xform
-        4. Make sure it is unchecked on objects you want to interact with
+    1. Add attribute called(has to be named exactly this, case sensitive) xr:disable_grab and make it a bool and varying. 
+    1. Add this to the world and to objects you want to move
+    2. Make sure it is checked on parent xform
+    3. Make sure it is unchecked on objects you want to interact with
 3. Create the object at 0,0,0 in Vicon for smaller objects
 4. Save the file with the same name and as a flatten to get rid of references
-        1. Blue arrow on xform means payload
-        2. I means instanceable 
-        3. Orange arrow on xform means reference
-        4. Both arrows suck, save as flatten
-        5. Source: https://forums.developer.nvidia.com/t/list-of-icons/202180/6 
+    1. Blue arrow on xform means payload
+    2. I means instanceable 
+    3. Orange arrow on xform means reference
+    4. Both arrows suck, save as flatten
+    5. Source: https://forums.developer.nvidia.com/t/list-of-icons/202180/6 
 5. Act of god or otherwise unmanageable issue
-        1. cry
-        2. Restart
+    1. cry
+    2. Restart
 6. VR not connecting
-        1. Restart headset
-        2. Connect to wifi
-        3. Enable quest link
-        4. Restart steamvr then connect to computer
-        5. Start vr in USD composer
+    1. Restart headset
+    2. Connect to wifi
+    3. Enable quest link
+    4. Restart steamvr then connect to computer
+    5. Start vr in USD composer
 
 
 
