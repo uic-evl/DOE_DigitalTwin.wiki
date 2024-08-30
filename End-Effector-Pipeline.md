@@ -16,7 +16,7 @@ PS please send video of this working and someone attempting to grab a test objec
 6. Note: The origin and roll pitch and yaw of each object within the link are relative to the location of their parent. It is not suggested to directly edit .urdf to change the orientation of the end effector. Instead find an already existing .urdf with the correct orientation and use code directly from that .urdf in the desired robot .urdf .
 7. In a new scene on the top ribbon click Isaac Utils->Workflows->URDF Importer
 8. You should now have a parent xform with the name of the robot and the desired end effector. Its xform may have an orange or blue arrow, these suck. So in files -> Save flattened as… .
-a. Saving as flatten makes the .usd file heavier but more reliable than working with references and payloads. 
+    1. Saving as flatten makes the .usd file heavier but more reliable than working with references and payloads. 
 
 
 ## Testing the End effector simulation import
@@ -37,19 +37,19 @@ There are a few steps to ensuring a good simulation of the End effector. The tes
     3. ensure that both devices are connected to the same wifi
 
 2. Connecting to Vicon:
-a. follow set up described on <link to Vicon wiki page >
-b. Ensure that scripts that use Vicon data use the IP address of the computer connected to the Vicon system
-c. ensure your import works(python):
-    import os
-    import ppath
-    import sys
-     sys.path.instert(0, Path(file to path name ))
+    1. follow set up described on <link to Vicon wiki page >
+    2. Ensure that scripts that use Vicon data use the IP address of the computer connected to the Vicon system
+    3. ensure your import works(python):
+         import os
+         import ppath
+         import sys
+         sys.path.instert(0, Path(file to path name ))
 
 ## Effectiveness testing
 The First thing that needs to be done is, an object needs to be created and set up to be Vicon detectable and it should have a corresponding object in the simulation. Briefly, I will explain how to create one and import it to OVIS.
 
 It is possible to compare the pose of the real arm with the Vicon trackers and compare that to the simulation pose. However, questions like:
- How accurate does the simulation need to be?
+ 'How accurate does the simulation need to be?'
 
 To test this, we need to ask a slightly different question: can the robot complete tasks properly? 
 Simply put a task could be as simple as moving an object from an arbitrary point A to point B.  
