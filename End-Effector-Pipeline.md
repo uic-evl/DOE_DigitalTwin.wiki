@@ -12,7 +12,7 @@ PS please send video of this working and someone attempting to grab a test objec
     1. Make note of the mesh and visual file paths
 3. In the .urdf locate <link name=[name first part of end effector]>
 4. Copy the link code starting at the first part of the end effector all the way to the last 
-5. Paste in the .urdf of the desired robot.
+5. Paste in the .urdf of the desired robot. you may have to change mimic joints to revolute joints. 
 6. Note: The origin and roll pitch and yaw of each object within the link are relative to the location of their parent. It is not suggested to directly edit .urdf to change the orientation of the end effector. Instead find an already existing .urdf with the correct orientation and use code directly from that .urdf in the desired robot .urdf .
 7. In a new scene on the top ribbon click Isaac Utils->Workflows->URDF Importer
 8. You should now have a parent xform with the name of the robot and the desired end effector. Its xform may have an orange or blue arrow, these suck. So in files -> Save flattened as… .
