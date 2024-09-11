@@ -4,6 +4,9 @@ When setting up [the Elephant Robotics ROS2 Repo](https://github.com/elephantrob
 * `sudo apt install ros-humble-joint-state-publisher`
 * `sudo apt install ros-humble-joint-state-publisher-gui`
 * `sudo apt install ros-humble-xacro`
+ 
+If you are having problems with the `em` module:
+* `pip install empy==3.3.4`
 
 Also, you will need to update the file pointed to in their "Troubleshooting" section. 
 
