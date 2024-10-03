@@ -9,7 +9,7 @@ Across our three main configurations, we want to test the possible combinations 
 
 ## Configuration 1: Omniverse-Only 
 
-|               |Windows 11 |Windows 10|Ubuntu|Mac   |
+|               |Windows Simple |Windows VR|Ubuntu Simple|Ubuntu VR|
 |---------------|-----------|----------|------|------|
 |ZMQ            |           |          |      |      |
 |RabbitMQ       |           |          |      |      |
@@ -17,17 +17,17 @@ Across our three main configurations, we want to test the possible combinations 
 
 ## Configuration 2: Omniverse-Unity 
 
-|               |Windows 11 |Windows 10|Ubuntu|Mac   |
+|               |Windows Simple |Windows VR|Ubuntu Simple|Ubuntu VR|
 |---------------|-----------|----------|------|------|
-|ZMQ            |           |          |      |      |
+|ZMQ            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Omniverse_Unity)          |          |      |      |
 |RabbitMQ       |           |          |      |      |
 |ROS            |           |          |      |      |
 
 ## Configuration 3: Unity-Only
 
-|               |Windows 11 |Windows 10|Ubuntu|Mac   |
+|               |Windows Simple |Windows VR|Ubuntu Simple|Ubuntu VR|
 |---------------|-----------|----------|------|------|
-|ZMQ            |           |          |      |      |
+|ZMQ            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Unity_Only)          |          |      |      |
 |RabbitMQ       |           |          |      |      |
-|ROS            |           |          |      |      |
+|ROS            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Unity_Only)          |          |      |      |
 
