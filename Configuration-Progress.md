@@ -13,7 +13,7 @@ Across our three main configurations, we want to test the possible combinations 
 |---------------|-----------|----------|------|------|
 |ZMQ            | Works     | Works (uses Live Sync for Sim-UI communication)    |      |      |
 |RabbitMQ       |           |          |      |      |
-|ROS            |           |          |      |      |
+|ROS            |           |          |Works      |      |
 
 
 ## Configuration 2: Omniverse-Unity 
