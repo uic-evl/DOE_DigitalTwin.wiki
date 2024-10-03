@@ -11,9 +11,10 @@ Across our three main configurations, we want to test the possible combinations 
 
 |               |Windows Simple |Windows VR|Ubuntu Simple|Ubuntu VR|
 |---------------|-----------|----------|------|------|
-|ZMQ            |           |          |      |      |
+|ZMQ            | Works     | Works (uses Live Sync for Sim-UI communication)    |      |      |
 |RabbitMQ       |           |          |      |      |
 |ROS            |           |          |      |      |
+
 
 ## Configuration 2: Omniverse-Unity 
 
