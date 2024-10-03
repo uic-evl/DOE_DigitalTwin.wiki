@@ -19,7 +19,7 @@ Across our three main configurations, we want to test the possible combinations 
 
 |               |Windows Simple |Windows VR|Ubuntu Simple|Ubuntu VR|
 |---------------|-----------|----------|------|------|
-|ZMQ            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Omniverse_Unity)          |          |      |      |
+|ZMQ            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Omniverse_Unity)          |[Demo Scene](https://github.com/uic-evl/DOE_DigitalTwin/blob/restructure/Unity/Windows/DT_VR/VR/Assets/Scenes/robotics_demo.unity)          |      |      |
 |RabbitMQ       |           |          |      |      |
 |ROS            |           |          |      |      |
 
