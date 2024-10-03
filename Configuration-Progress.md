@@ -29,5 +29,5 @@ Across our three main configurations, we want to test the possible combinations 
 |---------------|-----------|----------|------|------|
 |ZMQ            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Unity_Only)          |          |      |      |
 |RabbitMQ       |           |          |      |      |
-|ROS            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Unity_Only)          |          |      |      |
+|ROS            |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Windows/DT_Simple/Assets/Scenes/Unity_Only)          |          |      |[Sample Scenes](https://github.com/uic-evl/DOE_DigitalTwin/tree/restructure/Unity/Linux/DT_Simple/Assets/Scenes)      |
 
