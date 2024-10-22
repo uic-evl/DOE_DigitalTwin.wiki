@@ -2,7 +2,7 @@
 
 Here, you will find more detailed documentation about specific efforts done and projects. 
 
-Track our progress on the [Experiments](https://github.com/uic-evl/digital-twin/wiki/Experiments) page. 
+Track our progress on the [Configuration Progress](https://github.com/uic-evl/DOE_DigitalTwin/wiki/Configuration-Progress) page. 
 
 ## In-Depth Guides
 * [Connecting Unity to ROS2 on Ubuntu and Windows 10](https://github.com/uic-evl/digital-twin/wiki/Connecting-Unity-to-ROS2-on-Ubuntu-and-Windows-10)
